@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#eff8f4">
+    <title>Гид по Башкортостану</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+    <main id="homeView" class="page-view active">
+        <section class="hero">
+            <img id="heroImage" class="hero-image" src="" alt="Природа Башкортостана">
+            <div class="hero-overlay">
+                <div class="hero-search">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+                    <input type="search" id="searchInput" placeholder="Поиск мест и достопримечательностей...">
+                    <button id="clearSearchButton" type="button" aria-label="Очистить поиск">×</button>
+                </div>
+                <div class="hero-content">
+                    <p class="hero-eyebrow">ПРИРОДА · КУЛЬТУРА · ВПЕЧАТЛЕНИЯ</p>
+                    <h1>Открой<br>Башкортостан</h1>
+                    <p class="hero-description">Открой для себя красоту родного края. Находи интересные места и планируй путешествия.</p>
+                    <span id="locationBadge" class="location-badge" hidden>Геопозиция получена</span>
+                </div>
+                <span class="hero-caption">ТВОЁ ПУТЕШЕСТВИЕ НАЧИНАЕТСЯ ЗДЕСЬ</span>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-header">
+                <div><p class="section-eyebrow">ОТКРОЙ НОВЫЕ МЕСТА</p><h2 id="placesHeading">Популярные места</h2></div>
+                <div class="section-actions">
+                    <div class="carousel-controls">
+                        <button class="carousel-arrow" id="popularPrevButton" type="button" aria-label="Предыдущие места" aria-controls="popularPlaces" disabled><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"></path></svg></button>
+                        <button class="carousel-arrow" id="popularNextButton" type="button" aria-label="Следующие места" aria-controls="popularPlaces"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></button>
+                    </div>
+                    <button class="all-button" id="popularAllButton" type="button">Все <span>→</span></button>
+                </div>
+            </div>
+            <div class="horizontal-scroll" id="popularPlaces"></div>
+            <div class="empty-message" id="placesEmpty" hidden><h3>Ничего не найдено</h3><p>Попробуй изменить поисковый запрос.</p></div>
+        </section>
+
+        <section class="content-section categories-section">
+            <div class="section-header">
+                <div><p class="section-eyebrow">ВЫБИРАЙ ПО ИНТЕРЕСАМ</p><h2>Категории</h2></div>
+                <button class="all-button" id="allCategoriesButton" type="button">Все <span>→</span></button>
+            </div>
+            <div class="category-grid" id="categoryGrid"></div>
+        </section>
+
+        <footer class="photo-credits">Сейчас используются временные изображения-заглушки. Позже заменим их на реальные фотографии с проверенными источниками и лицензиями.</footer>
+    </main>
+
+    <section id="catalogView" class="page-view" hidden>
+        <div class="catalog-page">
+            <button id="catalogBackButton" class="back-button" type="button">← Главная</button>
+            <div class="catalog-title-row">
+                <div><p class="section-eyebrow">ИССЛЕДУЙ БАШКОРТОСТАН</p><h1>Все места</h1></div>
+                <button id="filtersToggleButton" class="filter-toggle" type="button" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Фильтры</button>
+            </div>
+            <div class="catalog-search"><input type="search" id="catalogSearchInput" placeholder="Поиск по каталогу..."></div>
+            <div class="catalog-filters" id="catalogFilters" hidden>
+                <div class="filters-grid">
+                    <div class="filter-field"><label for="catalogCategoryFilter">Категория</label><select id="catalogCategoryFilter"><option value="all">Все категории</option><option value="places">Достопримечательности</option><option value="lakes">Озёра</option><option value="waterfalls">Водопады и источники</option><option value="caves">Пещеры</option><option value="reserves">Заповедники и природные парки</option><option value="museums">Музеи</option><option value="monuments">Памятники</option><option value="restaurants">Рестораны и кафе</option><option value="parks">Парки и места отдыха</option></select></div>
+                    <div class="filter-field"><label for="catalogDistrictFilter">Район</label><select id="catalogDistrictFilter"><option value="all">Все районы</option></select></div>
+                    <div class="filter-field"><label for="catalogCostFilter">Стоимость</label><select id="catalogCostFilter"><option value="all">Любая</option><option value="free">Бесплатно</option><option value="paid">Платно или есть платные услуги</option></select></div>
+                    <div class="filter-field"><label for="catalogLeisureFilter">Тип отдыха</label><select id="catalogLeisureFilter"><option value="all">Любой</option><option value="nature">На природе</option><option value="active">Активный</option><option value="calm">Спокойный</option><option value="educational">Познавательный</option><option value="gastronomy">Гастрономический</option></select></div>
+                    <div class="filter-field"><label for="catalogAudienceFilter">Для кого</label><select id="catalogAudienceFilter"><option value="all">Для всех</option><option value="family">Для семьи</option><option value="company">Для компании</option><option value="solo">Можно одному</option></select></div>
+                    <div class="filter-field"><label for="catalogSeasonFilter">Сезон</label><select id="catalogSeasonFilter"><option value="all">Любой сезон</option><option value="spring">Весна</option><option value="summer">Лето</option><option value="autumn">Осень</option><option value="winter">Зима</option></select></div>
+                    <div class="filter-field"><label for="catalogPopularityFilter">Популярность</label><select id="catalogPopularityFilter"><option value="all">Все места</option><option value="popular">Популярные</option><option value="hidden">Малоизвестные</option></select></div>
+                    <div class="filter-field"><label for="catalogDistanceFilter">Расстояние от меня</label><select id="catalogDistanceFilter"><option value="all">Любое расстояние</option><option value="under30">До 30 км</option><option value="30to100">От 30 до 100 км</option><option value="over100">Более 100 км</option></select></div>
+                    <div class="filter-field"><label for="catalogSort">Сортировка</label><select id="catalogSort"><option value="popular">По популярности</option><option value="name">По названию</option><option value="nearest">Сначала ближайшие</option></select></div>
+                </div>
+                <p class="filter-hint" id="locationFilterHint" hidden>Чтобы использовать фильтры расстояния, отправь геопозицию боту в Telegram при запуске Mini App.</p>
+                <button id="resetCatalogFilters" class="reset-filters" type="button">Сбросить фильтры</button>
+            </div>
+            <p class="catalog-count" id="catalogResultsCount"></p>
+            <div class="catalog-grid" id="catalogGrid"></div>
+            <div class="empty-message" id="catalogEmpty" hidden><h3>Ничего не найдено</h3><p>Попробуй изменить фильтры или поисковый запрос.</p></div>
+        </div>
+    </section>
+
+    <section id="placeDetailsView" class="page-view" hidden>
+        <div class="detail-page">
+            <button id="detailBackButton" class="back-button" type="button">← Назад</button>
+            <article class="detail-card">
+                <div class="detail-photo-wrap"><img id="detailImage" src="" alt=""><span class="detail-photo-placeholder" id="detailPhotoPlaceholder" hidden>Временное изображение</span></div>
+                <div class="detail-content">
+                    <span class="place-category" id="detailCategory"></span>
+                    <h1 id="detailTitle"></h1>
+                    <div class="detail-rating-row"><span id="detailRatingInfo">☆☆☆☆☆ Рейтинг появится после подключения общей базы оценок</span><span id="detailDistanceInfo"></span></div>
+                    <p id="detailDescription" class="detail-description"></p>
+                    <section class="detail-summary"><h2>Краткая сводка</h2><p class="detail-summary-note">Подборка характеристик, по которым можно найти это место через фильтры каталога.</p><div id="detailSummaryTags" class="detail-tags"></div></section>
+                    <div class="detail-facts">
+                        <div><span>Район</span><strong id="detailDistrict"></strong></div>
+                        <div><span>Стоимость</span><strong id="detailCost"></strong></div>
+                        <div><span>Тип отдыха</span><strong id="detailLeisure"></strong></div>
+                        <div><span>Подходит для</span><strong id="detailAudience"></strong></div>
+                        <div><span>Сезоны</span><strong id="detailSeasons"></strong></div>
+                        <div><span>Адрес</span><strong id="detailAddress"></strong></div>
+                    </div>
+                    <p id="detailVisitNote" class="detail-visit-note"></p>
+                    <p id="detailPhotoCredit" class="detail-photo-credit"></p>
+                    <section class="reviews-section">
+                        <div class="reviews-heading"><div><p class="section-eyebrow">ОПЫТ ПОСЕТИТЕЛЕЙ</p><h2>Отзывы</h2></div><span id="reviewsCount" class="reviews-count">0</span></div>
+                        <p id="reviewsEmpty" class="reviews-empty">Пока отзывов нет. Можешь оставить первый!</p>
+                        <div id="reviewsList" class="reviews-list"></div>
+                        <form id="reviewForm" class="review-form">
+                            <label for="reviewTextInput">Оставить отзыв</label>
+                            <textarea id="reviewTextInput" minlength="5" maxlength="500" rows="4" required placeholder="Поделись впечатлениями об этом месте..."></textarea>
+                            <div class="review-form-footer"><span>От 5 до 500 символов</span><button type="submit" class="filter-toggle">Опубликовать</button></div>
+                            <p class="review-storage-note">Пока отзывы сохраняются только на этом устройстве. После подключения сервера они смогут отображаться у всех пользователей, а оценки будут связаны с профилями.</p>
+                        </form>
+                    </section>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Раздел карты оставлен в интерфейсе; реализацию карты добавим отдельно. -->
+    <section id="mapView" class="page-view" hidden>
+        <div class="other-page"><span class="other-page-label">НАВИГАЦИЯ</span><h1>Карта Башкортостана</h1><p>Здесь появится карта с достопримечательностями, музеями и другими интересными местами.</p><div class="placeholder-icon"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></div><span class="development-label">Раздел находится в разработке</span></div>
+    </section>
+
+    <section id="favoritesView" class="page-view" hidden>
+        <div class="other-page"><span class="other-page-label">ТВОИ СОХРАНЁННЫЕ МЕСТА</span><h1>Избранное</h1><p>Здесь будут находиться места, которые ты сохранишь.</p><div id="favoritesGrid" class="favorites-grid"></div><div id="favoritesEmpty" class="empty-message"><h3>Пока здесь пусто</h3><p>Нажимай на сердечко в карточках мест, чтобы добавлять их в избранное.</p></div></div>
+    </section>
+
+    <section id="profileView" class="page-view" hidden>
+        <div class="profile-page">
+            <div class="profile-heading">
+                <p class="section-eyebrow">ТВОЙ ЛИЧНЫЙ КАБИНЕТ</p>
+                <h1>Профиль</h1>
+                <p>Информация об аккаунте, сохранённых местах и твоих отзывах.</p>
+            </div>
+
+            <section class="profile-user-card">
+                <div class="profile-user-main">
+                    <div class="profile-avatar-wrap">
+                        <img id="profileAvatar" class="profile-avatar-image" src="" alt="Аватар профиля" hidden>
+                        <div id="profileAvatarFallback" class="profile-avatar-fallback">Г</div>
+                    </div>
+                    <div class="profile-user-data">
+                        <h2 id="profileName">Гость</h2>
+                        <p id="profileUsername">Открой приложение через Telegram</p>
+                        <span id="profileConnectionStatus" class="profile-status">Гостевой режим</span>
+                    </div>
+                </div>
+
+                <div class="profile-stats">
+                    <div class="profile-stat"><strong id="profileFavoritesCount">0</strong><span>Избранное</span></div>
+                    <div class="profile-stat"><strong id="profileReviewsCount">0</strong><span>Мои отзывы</span></div>
+                    <div class="profile-stat"><strong id="profilePlacesCount">0</strong><span>Мест в каталоге</span></div>
+                </div>
+            </section>
+
+            <form id="profileForm" class="profile-edit-form">
+                <div>
+                    <p class="section-eyebrow">НАСТРОЙКИ</p>
+                    <h2>Имя в приложении</h2>
+                    <p class="profile-form-description">Можно задать имя, которое будет отображаться рядом с твоими отзывами.</p>
+                </div>
+                <label for="profileDisplayNameInput">Отображаемое имя</label>
+                <input id="profileDisplayNameInput" type="text" maxlength="32" placeholder="По умолчанию имя из Telegram" autocomplete="nickname">
+                <p class="profile-form-hint">Это имя сохранится только на этом устройстве. Имя и username в самом Telegram не изменятся.</p>
+                <button class="profile-save-button" type="submit">Сохранить имя</button>
+                <p id="profileSaveStatus" class="profile-save-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <button id="profileResetButton" class="profile-reset-button" type="button">Вернуть имя из Telegram</button>
+
+            <section class="profile-info-card">
+                <h2>Как работает профиль</h2>
+                <p>Имя и username загружаются из Telegram, когда приложение открыто через бота. Избранное, отзывы и выбранное отображаемое имя пока хранятся на этом устройстве.</p>
+                <p>Чтобы профиль, отзывы и оценки синхронизировались между разными устройствами, позже подключим сервер и проверку данных Telegram.</p>
+            </section>
+        </div>
+    </section>
+
+    <nav class="bottom-nav">
+        <button class="nav-item active" data-tab="home" type="button"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Главная</span></button>
+        <button class="nav-item" data-tab="map" type="button"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span>Карта</span></button>
+        <button class="nav-item" data-tab="favorites" type="button"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg><span>Избранное</span></button>
+        <button class="nav-item" data-tab="profile" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg><span>Профиль</span></button>
+    </nav>
+</div>
+</body>
+</html>

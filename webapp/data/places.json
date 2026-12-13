@@ -1,0 +1,1784 @@
+[
+    {
+        "id": "places-01",
+        "name": "Гора Иремель",
+        "description": "Один из самых известных горных массивов Южного Урала. Маршруты проходят через хвойные леса, курумники и открытые горные участки.",
+        "latitude": 54.52,
+        "longitude": 58.8425,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Iremel.jpg?width=1280",
+        "photoCredit": "Acodered",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Mount_Iremel.jpg",
+        "tags": [
+            "горы",
+            "поход",
+            "природа"
+        ],
+        "isPopular": true,
+        "popularRank": 1
+    },
+    {
+        "id": "places-02",
+        "name": "Шихан Торатау",
+        "description": "Один из знаменитых башкирских шиханов — древний риф с характерным силуэтом и панорамными видами на окрестности.",
+        "latitude": 53.5547,
+        "longitude": 56.0978,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shihan_Toratau.jpg?width=1280",
+        "photoCredit": "Tsibin Konstantin",
+        "photoLicense": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Shihan_Toratau.jpg",
+        "tags": [
+            "шихан",
+            "геология",
+            "панорама"
+        ],
+        "isPopular": true,
+        "popularRank": 2
+    },
+    {
+        "id": "places-03",
+        "name": "Шихан Юрактау",
+        "description": "Один из Стерлитамакских шиханов. С вершины открываются виды на степные пространства и соседние горы.",
+        "latitude": 53.678,
+        "longitude": 56.072,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shihan_iurak-tau_Sterlitamak.jpg?width=1280",
+        "photoCredit": "qweasdqwe",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Shihan_iurak-tau_Sterlitamak.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Shihan_iurak-tau_Sterlitamak.jpg",
+        "tags": [
+            "шихан",
+            "природа",
+            "геология"
+        ]
+    },
+    {
+        "id": "places-04",
+        "name": "Шихан Куштау",
+        "description": "Горный массив рядом со Стерлитамаком, известный лесными склонами и характерным видом с соседних шиханов.",
+        "latitude": 53.625,
+        "longitude": 56.01,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kushtau.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kushtau.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Kushtau.jpg",
+        "tags": [
+            "шихан",
+            "лес",
+            "горы"
+        ]
+    },
+    {
+        "id": "places-05",
+        "name": "Инзерские зубчатки",
+        "description": "Живописный скальный гребень в Белорецком районе. Место известно необычными каменными башнями и панорамами Южного Урала.",
+        "latitude": 54.2609,
+        "longitude": 58.3568,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%BD%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D1%83%D0%B1%D1%87%D0%B0%D1%82%D0%BA%D0%B81.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D1%83%D0%B1%D1%87%D0%B0%D1%82%D0%BA%D0%B81.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D1%83%D0%B1%D1%87%D0%B0%D1%82%D0%BA%D0%B81.jpg",
+        "tags": [
+            "скалы",
+            "поход",
+            "панорама"
+        ],
+        "isPopular": true,
+        "popularRank": 3
+    },
+    {
+        "id": "places-06",
+        "name": "Павловское водохранилище",
+        "description": "Крупное водохранилище на реке Уфе, окружённое лесистыми берегами. Популярное направление для отдыха у воды и прогулок.",
+        "latitude": 55.42,
+        "longitude": 56.57,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pavlovka_reservoir.jpg?width=1280",
+        "photoCredit": "Boris Bartels",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pavlovka_reservoir.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Pavlovka_reservoir.jpg",
+        "tags": [
+            "вода",
+            "природа",
+            "отдых"
+        ]
+    },
+    {
+        "id": "places-07",
+        "name": "Мавзолей Тура-хана",
+        "description": "Средневековый памятник архитектуры в Чишминском районе. Каменное сооружение связывают с историей башкирских земель XIV–XV веков.",
+        "latitude": 54.6049,
+        "longitude": 55.2185,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%A2%D1%83%D1%80%D0%B0-%D1%85%D0%B0%D0%BD%D0%B0_%D0%B2_%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%B8%D0%B8.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%A2%D1%83%D1%80%D0%B0-%D1%85%D0%B0%D0%BD%D0%B0_%D0%B2_%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%B8%D0%B8.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%A2%D1%83%D1%80%D0%B0-%D1%85%D0%B0%D0%BD%D0%B0_%D0%B2_%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%B8%D0%B8.jpg",
+        "tags": [
+            "история",
+            "архитектура",
+            "наследие"
+        ]
+    },
+    {
+        "id": "places-08",
+        "name": "Мавзолей Хусейн-бека",
+        "description": "Исторический мавзолей XIV века недалеко от Чишмов. Один из важных памятников ранней исламской архитектуры региона.",
+        "latitude": 54.6078,
+        "longitude": 55.214,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum_of_Huseynbek.jpg?width=1280",
+        "photoCredit": "Kudrjashov Andrey",
+        "photoLicense": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Huseynbek.jpg",
+        "tags": [
+            "история",
+            "архитектура",
+            "наследие"
+        ]
+    },
+    {
+        "id": "places-09",
+        "name": "Нугушское водохранилище",
+        "description": "Живописное водохранилище на территории национального парка «Башкирия». Берега, леса и скальные виды делают его популярным местом отдыха.",
+        "latitude": 53.05,
+        "longitude": 56.43,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%B3%D1%83%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%8B.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%83%D0%B3%D1%83%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%8B.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%83%D0%B3%D1%83%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%8B.jpg",
+        "tags": [
+            "водохранилище",
+            "природа",
+            "отдых"
+        ],
+        "isPopular": true,
+        "popularRank": 4
+    },
+    {
+        "id": "places-10",
+        "name": "Арский камень",
+        "description": "Известная скальная достопримечательность Белорецкого района на берегу реки Белой. Подходит для короткой природной остановки и фотопрогулки.",
+        "latitude": 53.93,
+        "longitude": 58.38,
+        "category": "places",
+        "categoryLabel": "Достопримечательности",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Belaya_River.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Belaya_River.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:The_Belaya_River.jpg",
+        "tags": [
+            "скалы",
+            "река",
+            "природа"
+        ]
+    },
+    {
+        "id": "lakes-01",
+        "name": "Озеро Банное (Якты-Куль)",
+        "description": "Горное озеро на Южном Урале, окружённое лесистыми склонами. Один из известных водоёмов для отдыха в Абзелиловском районе.",
+        "latitude": 53.5933,
+        "longitude": 58.6375,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%AF%D0%BA%D1%82%D1%8B-%D0%9A%D1%83%D0%BB%D1%8C_(%D0%91%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5).jpg?width=1280",
+        "photoCredit": "Trip2sochi",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%AF%D0%BA%D1%82%D1%8B-%D0%9A%D1%83%D0%BB%D1%8C_(%D0%91%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5).jpg",
+        "tags": [
+            "озеро",
+            "отдых",
+            "горы"
+        ],
+        "isPopular": true,
+        "popularRank": 5
+    },
+    {
+        "id": "lakes-02",
+        "name": "Озеро Аслыкуль",
+        "description": "Крупное озеро Башкортостана с широкими берегами и открытыми степными пейзажами. Территория известна природным парком.",
+        "latitude": 54.3099,
+        "longitude": 54.6136,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Aslykul.jpg?width=1280",
+        "photoCredit": "Acodered",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Lake_Aslykul.jpg",
+        "tags": [
+            "озеро",
+            "природный парк",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-03",
+        "name": "Озеро Кандрыкуль",
+        "description": "Озеро в Туймазинском районе, известное чистой водой, песчаными берегами и природной территорией вокруг водоёма.",
+        "latitude": 54.5167,
+        "longitude": 53.9667,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D0%B0%D0%BD%D0%B4%D1%80%D1%8B%D0%BA%D1%83%D0%BB%D1%8C_(%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg?width=1280",
+        "photoCredit": "Regina Ilyasova",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D0%B0%D0%BD%D0%B4%D1%80%D1%8B%D0%BA%D1%83%D0%BB%D1%8C_(%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg",
+        "tags": [
+            "озеро",
+            "пляж",
+            "природа"
+        ]
+    },
+    {
+        "id": "lakes-04",
+        "name": "Озеро Талкас",
+        "description": "Горное озеро у хребта Ирендык в Баймакском районе. Берега окружены холмами, а вода отличается прозрачностью.",
+        "latitude": 52.926,
+        "longitude": 58.333,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Talkas.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lake_Talkas.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Lake_Talkas.jpg",
+        "tags": [
+            "озеро",
+            "горы",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-05",
+        "name": "Озеро Калкан",
+        "description": "Горное озеро в Учалинском районе, известное прозрачной водой и живописными видами на окрестные холмы. Поблизости находится гора Калкан.",
+        "latitude": 54.430262,
+        "longitude": 59.336434,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Kalkan.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Lake_Kalkan.jpg",
+        "photoCredit": "Автор: Pesotsky",
+        "photoLicense": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": [
+            "озеро",
+            "вода",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-06",
+        "name": "Озеро Ургун",
+        "description": "Одно из крупных озёр Учалинского района. На его берегах можно отдохнуть у воды и полюбоваться уральскими пейзажами.",
+        "latitude": 54.3975,
+        "longitude": 59.408333,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D3%A8%D1%80%D0%B3%D3%A9%D0%BD_%D0%BA%D2%AF%D0%BB%D0%B5.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D3%A8%D1%80%D0%B3%D3%A9%D0%BD_%D0%BA%D2%AF%D0%BB%D0%B5.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D3%A8%D1%80%D0%B3%D3%A9%D0%BD_%D0%BA%D2%AF%D0%BB%D0%B5.jpg",
+        "tags": [
+            "озеро",
+            "вода",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-07",
+        "name": "Озеро Тугар-Салган",
+        "description": "Небольшое живописное озеро у подножия шихана Торатау. Его часто посещают во время поездок к знаменитому геологическому памятнику.",
+        "latitude": 53.566667,
+        "longitude": 56.102778,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tugar-Salgan.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Tugar-Salgan.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tugar-Salgan.jpg",
+        "tags": [
+            "озеро",
+            "вода",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-08",
+        "name": "Белое озеро",
+        "description": "Природный водоём в Гафурийском районе, окружённый лесными и луговыми ландшафтами. Место подходит для спокойного отдыха на природе.",
+        "latitude": 54.04,
+        "longitude": 56.273439,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Beloe%2C_Bashkortostan.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Lake_Beloe%2C_Bashkortostan.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lake_Beloe%2C_Bashkortostan.jpg",
+        "tags": [
+            "озеро",
+            "вода",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-09",
+        "name": "Озеро Кызылга",
+        "description": "Живописное озеро в Башкортостане с открытыми берегами и спокойными водными пейзажами. Подойдёт для короткой остановки и отдыха на природе.",
+        "latitude": 54.516667,
+        "longitude": 56.234722,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%B3%D0%B0.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%B3%D0%B0.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%B3%D0%B0.jpg",
+        "tags": [
+            "озеро",
+            "вода",
+            "отдых"
+        ]
+    },
+    {
+        "id": "lakes-10",
+        "name": "Солёное озеро Якут",
+        "description": "Небольшое солёное озеро в Куюргазинском районе, образованное выходами минерализованных источников. Рядом находится Якутовский солёный источник.",
+        "latitude": 52.4551,
+        "longitude": 55.7637,
+        "category": "lakes",
+        "categoryLabel": "Озёра",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%AF%D2%A1%D1%83%D1%82_%D0%BA%D2%AF%D0%BB%D0%B5.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%AF%D2%A1%D1%83%D1%82_%D0%BA%D2%AF%D0%BB%D0%B5.jpg",
+        "photoCredit": "Автор: Рәшиҙә Ғизәтуллина",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "tags": [
+            "озеро",
+            "вода",
+            "отдых"
+        ]
+    },
+    {
+        "id": "waterfalls-01",
+        "name": "Водопад Атыш",
+        "description": "Один из самых известных водопадов Южного Урала. Вода выходит из пещерного отверстия в скальном массиве и падает в природную чашу.",
+        "latitude": 54.55535,
+        "longitude": 57.271667,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Atysh_waterfall.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Atysh_waterfall.jpg",
+        "photoCredit": "Автор: Acodered",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-02",
+        "name": "Водопад Гадельша",
+        "description": "Каскадный водопад на юго-востоке Башкортостана. Особенно выразительно выглядит в период полноводья и после дождей.",
+        "latitude": 52.757544,
+        "longitude": 58.3722,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%93%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%88%D0%B0_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%D1%8E.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%93%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%88%D0%B0_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%D1%8E.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%93%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%88%D0%B0_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%D1%8E.jpg",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-03",
+        "name": "Водопад Кук-Караук",
+        "description": "Каскадный водопад на реке Кук-Караук в Ишимбайском районе. Вокруг находятся скалы и лесные склоны.",
+        "latitude": 53.600986,
+        "longitude": 56.684561,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuk-Karauk_waterfall.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Kuk-Karauk_waterfall.jpg",
+        "photoCredit": "Автор: Acodered",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-04",
+        "name": "Водопад Куперля",
+        "description": "Водопад в национальном парке «Башкирия», известный соседством с природным карстовым мостом. Это одна из популярных природных точек парка.",
+        "latitude": 53.1525,
+        "longitude": 56.6378,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%9A%D1%83%D0%BF%D0%B5%D1%80%D0%BB%D1%8F_(%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%9A%D1%83%D0%BF%D0%B5%D1%80%D0%BB%D1%8F_(%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%9A%D1%83%D0%BF%D0%B5%D1%80%D0%BB%D1%8F_(%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-05",
+        "name": "Водопад Шарлама",
+        "description": "Небольшой водопад рядом с озером Аслы-Куль. Вокруг — холмистые берега и природные ландшафты Давлекановского района.",
+        "latitude": 54.284883,
+        "longitude": 54.50945,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%A8%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%A8%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0.jpg",
+        "photoCredit": "Автор: Ole don",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-06",
+        "name": "Шумиловский водопад",
+        "description": "Природный водопад в Туймазинском районе. Вода стекает по каменным уступам среди зелёной растительности.",
+        "latitude": 54.34823,
+        "longitude": 53.62188,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A8%D1%83%D0%BC%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4%2C_%D0%A2%D1%83%D0%B9%D0%BC%D0%B0%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_1.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A8%D1%83%D0%BC%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4%2C_%D0%A2%D1%83%D0%B9%D0%BC%D0%B0%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_1.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%A8%D1%83%D0%BC%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4%2C_%D0%A2%D1%83%D0%B9%D0%BC%D0%B0%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_1.jpg",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-07",
+        "name": "Асинский зеркальный водопад",
+        "description": "Водопад в Белорецком районе, известный гладкой скальной поверхностью, по которой стекает вода. Его также называют Абзановским зеркальным водопадом.",
+        "latitude": 54.46113,
+        "longitude": 56.64778,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D1%81%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4.jpg",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-08",
+        "name": "Водопады на реке Могак",
+        "description": "Каскады на реке Могак в Абзелиловском районе. Это природная точка среди лесистых склонов Южного Урала.",
+        "latitude": 53.488873,
+        "longitude": 58.511136,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Falls_on_the_river_Mogak_(Abzelilovsky_District).jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Falls_on_the_river_Mogak_(Abzelilovsky_District).jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Falls_on_the_river_Mogak_(Abzelilovsky_District).jpg",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-09",
+        "name": "Водопад в Хайбуллинском районе",
+        "description": "Небольшой природный водопад в Хайбуллинском районе. Фото относится к водопадам этого района; точку на карте следует считать ориентировочной до уточнения конкретного маршрута.",
+        "latitude": 51.95,
+        "longitude": 58.15,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%B2_%D0%A5%D0%B0%D0%B9%D0%B1%D1%83%D0%BB%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5_%D0%A0%D0%91.JPG?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%B2_%D0%A5%D0%B0%D0%B9%D0%B1%D1%83%D0%BB%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5_%D0%A0%D0%91.JPG",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%B2_%D0%A5%D0%B0%D0%B9%D0%B1%D1%83%D0%BB%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5_%D0%A0%D0%91.JPG",
+        "tags": [
+            "водопад",
+            "вода",
+            "природа"
+        ]
+    },
+    {
+        "id": "waterfalls-10",
+        "name": "Источник Красный Ключ",
+        "description": "Мощный карстовый источник в Нуримановском районе. Известен большим водным потоком, бирюзовым оттенком воды и живописной территорией вокруг.",
+        "latitude": 55.3788,
+        "longitude": 56.6811,
+        "category": "waterfalls",
+        "categoryLabel": "Водопады",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%22%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%8E%D1%87%22.jpg?width=1280",
+        "photoCredit": "Aydar Daminov",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%22%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%8E%D1%87%22.jpg",
+        "tags": [
+            "источник",
+            "карст",
+            "вода"
+        ]
+    },
+    {
+        "id": "caves-01",
+        "name": "Капова пещера (Шульган-Таш)",
+        "description": "Знаменитая пещера в Бурзянском районе, известная палеолитическими наскальными рисунками и подземными залами.",
+        "latitude": 53.0431,
+        "longitude": 57.0639,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D0%B0%D0%BD-%D0%A2%D0%B0%D1%88_(%D0%9A%D0%B0%D0%BF%D0%BE%D0%B2%D0%B0).jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D0%B0%D0%BD-%D0%A2%D0%B0%D1%88_(%D0%9A%D0%B0%D0%BF%D0%BE%D0%B2%D0%B0).jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D0%B0%D0%BD-%D0%A2%D0%B0%D1%88_(%D0%9A%D0%B0%D0%BF%D0%BE%D0%B2%D0%B0).jpg",
+        "tags": [
+            "пещера",
+            "наскальная живопись",
+            "история"
+        ],
+        "isPopular": true,
+        "popularRank": 6
+    },
+    {
+        "id": "caves-02",
+        "name": "Аскинская ледяная пещера",
+        "description": "Пещера с крупными ледяными образованиями, которые сохраняются в холодный сезон. Находится в Архангельском районе.",
+        "latitude": 54.145,
+        "longitude": 56.148,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D1%81%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0,_%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D1%8B%D0%B5_%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0,_%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D1%8B%D0%B5_%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0,_%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D1%8B%D0%B5_%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg",
+        "tags": [
+            "пещера",
+            "лёд",
+            "геология"
+        ]
+    },
+    {
+        "id": "caves-03",
+        "name": "Пещера Сумган-Кутук",
+        "description": "Большая карстовая пещера на территории национального парка «Башкирия», известная глубокой входной шахтой и протяжёнными ходами.",
+        "latitude": 53.0006,
+        "longitude": 56.7511,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D1%83%D0%BC%D0%B3%D0%B0%D0%BD-%D0%9A%D1%83%D1%82%D1%83%D0%BA.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83%D0%BC%D0%B3%D0%B0%D0%BD-%D0%9A%D1%83%D1%82%D1%83%D0%BA.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83%D0%BC%D0%B3%D0%B0%D0%BD-%D0%9A%D1%83%D1%82%D1%83%D0%BA.jpg",
+        "tags": [
+            "пещера",
+            "карст",
+            "геология"
+        ]
+    },
+    {
+        "id": "caves-04",
+        "name": "Идрисовская пещера (Дворец)",
+        "description": "Пещера над рекой Юрюзань в Салаватском районе. С площадки у входа открываются виды на долину реки.",
+        "latitude": 55.0428,
+        "longitude": 58.1508,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_(%D0%98%D0%B4%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)_%D0%BD%D0%B0_%D1%80.%D0%AE%D1%80%D1%8E%D0%B7%D0%B0%D0%BD%D1%8C.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_(%D0%98%D0%B4%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)_%D0%BD%D0%B0_%D1%80.%D0%AE%D1%80%D1%8E%D0%B7%D0%B0%D0%BD%D1%8C.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_(%D0%98%D0%B4%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)_%D0%BD%D0%B0_%D1%80.%D0%AE%D1%80%D1%8E%D0%B7%D0%B0%D0%BD%D1%8C.jpg",
+        "tags": [
+            "пещера",
+            "река",
+            "виды"
+        ]
+    },
+    {
+        "id": "caves-05",
+        "name": "Пещера Куэшта",
+        "description": "Природный памятник в Иглинском районе. Пещера известна карстовыми формами и входом среди лесного ландшафта.",
+        "latitude": 54.72,
+        "longitude": 56.35,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%22%D0%9A%D1%83%D1%8D%D1%88%D1%82%D0%B0%22.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%22%D0%9A%D1%83%D1%8D%D1%88%D1%82%D0%B0%22.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%22%D0%9A%D1%83%D1%8D%D1%88%D1%82%D0%B0%22.jpg",
+        "tags": [
+            "пещера",
+            "карст",
+            "природа"
+        ]
+    },
+    {
+        "id": "caves-06",
+        "name": "Охлебининская гипсовая пещера",
+        "description": "Гипсовая пещера в Иглинском районе, сформированная в растворимых горных породах. Вход и окрестности относятся к природным объектам региона.",
+        "latitude": 54.4826,
+        "longitude": 56.4204,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D1%85%D0%BB%D0%B5%D0%B1%D0%B8%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0.jpg?width=1280",
+        "photoCredit": "Salminufa",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%85%D0%BB%D0%B5%D0%B1%D0%B8%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0.jpg",
+        "tags": [
+            "пещера",
+            "гипс",
+            "геология"
+        ]
+    },
+    {
+        "id": "caves-07",
+        "name": "Карламанская пещера",
+        "description": "Карстовая пещера в Кармаскалинском районе. В окрестностях встречаются известняковые скальные выходы и природные формы рельефа.",
+        "latitude": 54.38,
+        "longitude": 56.1,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%BA%D0%B0%D0%BB%D1%8B_%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D1%8B_%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(2)_-_panoramio.jpg?width=1280",
+        "photoCredit": "Kudrjashov Andrey",
+        "photoLicense": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D1%8B_%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D1%8B_%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(2)_-_panoramio.jpg",
+        "tags": [
+            "пещера",
+            "карст",
+            "скалы"
+        ]
+    },
+    {
+        "id": "caves-08",
+        "name": "Киндерлинская пещера (Пещера Победы)",
+        "description": "Одна из протяжённых пещер Башкортостана. Объект относится к крупным карстовым системам региона; посещение требует подготовки и соблюдения правил охраны природы.",
+        "latitude": 54.157,
+        "longitude": 56.854,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B.jpg",
+        "tags": [
+            "пещера",
+            "карст",
+            "спелеология"
+        ]
+    },
+    {
+        "id": "caves-09",
+        "name": "Пещера Тайна",
+        "description": "Пещера в природном ландшафте Башкортостана, представленная в фотоколлекции национального парка «Башкирия».",
+        "latitude": 53.05,
+        "longitude": 56.6,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A2%D0%B0%D0%B9%D0%BD%D0%B0.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A2%D0%B0%D0%B9%D0%BD%D0%B0.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%89%D0%B5%D1%80%D0%B0_%D0%A2%D0%B0%D0%B9%D0%BD%D0%B0.jpg",
+        "tags": [
+            "пещера",
+            "природа",
+            "геология"
+        ]
+    },
+    {
+        "id": "caves-10",
+        "name": "Заповедная пещера",
+        "description": "Пещерный объект Башкортостана, фотография которого размещена в тематической коллекции Wikimedia Commons о пещерах региона.",
+        "latitude": 54.4,
+        "longitude": 56.5,
+        "category": "caves",
+        "categoryLabel": "Пещеры",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0.jpg",
+        "tags": [
+            "пещера",
+            "природа",
+            "карст"
+        ]
+    },
+    {
+        "id": "reserves-01",
+        "name": "Природный парк «Иремель»",
+        "description": "Охраняемая природная территория вокруг горного массива Иремель. Здесь сохраняются горные леса, луга и редкие природные сообщества.",
+        "latitude": 54.52,
+        "longitude": 58.8425,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Iremel.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mount_Iremel.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Mount_Iremel.jpg",
+        "tags": [
+            "природный парк",
+            "горы",
+            "экотропа"
+        ]
+    },
+    {
+        "id": "reserves-02",
+        "name": "Природный парк «Зилим»",
+        "description": "Территория природного парка в долине реки Зилим с лесными массивами, скалами и карстовыми ландшафтами.",
+        "latitude": 54.0,
+        "longitude": 56.4,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Valley_of_the_Belaya_River.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Valley_of_the_Belaya_River.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:The_Valley_of_the_Belaya_River.jpg",
+        "tags": [
+            "природный парк",
+            "река",
+            "скалы"
+        ]
+    },
+    {
+        "id": "reserves-03",
+        "name": "Природный парк «Кандры-Куль»",
+        "description": "Охраняемая территория вокруг озера Кандрыкуль. Включает водные и прибрежные экосистемы, места отдыха и природные маршруты.",
+        "latitude": 54.5167,
+        "longitude": 53.9667,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D0%B0%D0%BD%D0%B4%D1%80%D1%8B%D0%BA%D1%83%D0%BB%D1%8C_(%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg?width=1280",
+        "photoCredit": "Regina Ilyasova",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D0%B0%D0%BD%D0%B4%D1%80%D1%8B%D0%BA%D1%83%D0%BB%D1%8C_(%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD).jpg",
+        "tags": [
+            "природный парк",
+            "озеро",
+            "экология"
+        ]
+    },
+    {
+        "id": "reserves-04",
+        "name": "Природный памятник «Инзерские зубчатки»",
+        "description": "Охраняемый скальный массив в Белорецком районе. Известен каменными останцами, горными лесами и видовыми точками.",
+        "latitude": 54.2609,
+        "longitude": 58.3568,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%BD%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D1%83%D0%B1%D1%87%D0%B0%D1%82%D0%BA%D0%B81.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D1%83%D0%B1%D1%87%D0%B0%D1%82%D0%BA%D0%B81.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D1%83%D0%B1%D1%87%D0%B0%D1%82%D0%BA%D0%B81.jpg",
+        "tags": [
+            "памятник природы",
+            "скалы",
+            "горы"
+        ]
+    },
+    {
+        "id": "reserves-05",
+        "name": "Природный парк «Мурадымовское ущелье»",
+        "description": "Охраняемая природная территория на юге Башкортостана. Известна известняковыми скалами, пещерами, лесными склонами и туристическими маршрутами.",
+        "latitude": 52.916667,
+        "longitude": 56.883333,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D1%83%D1%80%D0%B0%D0%B4%D1%8B%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5_%D1%83%D1%89%D0%B5%D0%BB%D1%8C%D0%B5_(%D0%B2%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B).jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D1%80%D0%B0%D0%B4%D1%8B%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5_%D1%83%D1%89%D0%B5%D0%BB%D1%8C%D0%B5_(%D0%B2%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B).jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D1%80%D0%B0%D0%B4%D1%8B%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5_%D1%83%D1%89%D0%B5%D0%BB%D1%8C%D0%B5_(%D0%B2%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B).jpg",
+        "tags": [
+            "заповедник",
+            "природа",
+            "экотуризм"
+        ]
+    },
+    {
+        "id": "reserves-06",
+        "name": "Национальный парк «Башкирия»",
+        "description": "Национальный парк на Южном Урале с долиной реки Белой, лесами, карстовыми скалами и Нугушским водохранилищем.",
+        "latitude": 53.012158,
+        "longitude": 57.165508,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cliffs_in_Bashkiriya_National_Park.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:The_cliffs_in_Bashkiriya_National_Park.jpg",
+        "photoCredit": "Автор: SoloveiYegor",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "tags": [
+            "заповедник",
+            "природа",
+            "экотуризм"
+        ]
+    },
+    {
+        "id": "reserves-07",
+        "name": "Южно-Уральский государственный заповедник",
+        "description": "Крупная охраняемая территория в горной части Южного Урала. Здесь сохраняются горные леса, хребты, реки и характерные уральские экосистемы.",
+        "latitude": 54.55,
+        "longitude": 57.78,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A8%D0%B5%D0%BB%D0%BE%D0%BC.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A8%D0%B5%D0%BB%D0%BE%D0%BC.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A8%D0%B5%D0%BB%D0%BE%D0%BC.jpg",
+        "tags": [
+            "заповедник",
+            "природа",
+            "экотуризм"
+        ]
+    },
+    {
+        "id": "reserves-08",
+        "name": "Башкирский государственный заповедник",
+        "description": "Заповедная территория в Бурзянском районе, созданная для сохранения горно-лесных природных комплексов Южного Урала.",
+        "latitude": 53.1,
+        "longitude": 57.5,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.jpg",
+        "tags": [
+            "заповедник",
+            "природа",
+            "экотуризм"
+        ]
+    },
+    {
+        "id": "reserves-09",
+        "name": "Заповедник «Шайтан-Тау»",
+        "description": "Государственный природный заповедник на стыке Башкортостана и Оренбургской области. Территория известна степными и лесными ландшафтами.",
+        "latitude": 51.82,
+        "longitude": 57.35,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA_%22%D0%A8%D0%B0%D0%B9%D1%82%D0%B0%D0%BD-%D0%A2%D0%B0%D1%83%22.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA_%22%D0%A8%D0%B0%D0%B9%D1%82%D0%B0%D0%BD-%D0%A2%D0%B0%D1%83%22.jpg",
+        "photoCredit": "Автор: Шайтан-Тау",
+        "photoLicense": "Лицензия указана на странице файла",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA_%22%D0%A8%D0%B0%D0%B9%D1%82%D0%B0%D0%BD-%D0%A2%D0%B0%D1%83%22.jpg",
+        "tags": [
+            "заповедник",
+            "природа",
+            "экотуризм"
+        ]
+    },
+    {
+        "id": "reserves-10",
+        "name": "Природный парк «Аслы-Куль»",
+        "description": "Охраняемая природная территория вокруг озера Аслы-Куль и прилегающих ландшафтов. Здесь встречаются открытые берега, степные участки и холмы.",
+        "latitude": 54.3117,
+        "longitude": 54.5718,
+        "category": "reserves",
+        "categoryLabel": "Заповедники и природные парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%C2%AB%D0%90%D1%81%D0%BB%D1%8B-%D0%9A%D1%83%D0%BB%D1%8C%C2%BB%2C_%D0%94%D0%B0%D0%B2%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_6.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%C2%AB%D0%90%D1%81%D0%BB%D1%8B-%D0%9A%D1%83%D0%BB%D1%8C%C2%BB%2C_%D0%94%D0%B0%D0%B2%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_6.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%C2%AB%D0%90%D1%81%D0%BB%D1%8B-%D0%9A%D1%83%D0%BB%D1%8C%C2%BB%2C_%D0%94%D0%B0%D0%B2%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_6.jpg",
+        "tags": [
+            "заповедник",
+            "природа",
+            "экотуризм"
+        ]
+    },
+    {
+        "id": "museums-01",
+        "name": "Национальный музей Республики Башкортостан",
+        "description": "Один из главных музеев республики. Экспозиции рассказывают о природе, истории, археологии и культуре Башкортостана.",
+        "latitude": 54.719439,
+        "longitude": 55.946031,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bashkortostan_National_Museum_(March_2025)_-0_1.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Bashkortostan_National_Museum_(March_2025)_-0_1.jpg",
+        "photoCredit": "Автор: Vyacheslav Bukharov",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-02",
+        "name": "Башкирский государственный художественный музей имени М. В. Нестерова",
+        "description": "Художественный музей в Уфе с коллекцией русского и башкирского искусства, живописи, графики и декоративно-прикладных работ.",
+        "latitude": 54.7242,
+        "longitude": 55.9361,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nesterov's_art_museum_in_Ufa_(March_2025)_-0_1.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Nesterov's_art_museum_in_Ufa_(March_2025)_-0_1.jpg",
+        "photoCredit": "Автор: Vyacheslav Bukharov",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nesterov's_art_museum_in_Ufa_(March_2025)_-0_1.jpg",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-03",
+        "name": "Музей археологии и этнографии",
+        "description": "Музейный комплекс в Уфе, посвящённый археологии, этнографии и древней истории народов Южного Урала.",
+        "latitude": 54.728,
+        "longitude": 55.944,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethnology_museum_(Ufa)-6.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ethnology_museum_(Ufa)-6.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ethnology_museum_(Ufa)-6.jpg",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-04",
+        "name": "Музей истории города Уфы",
+        "description": "Музей в историческом центре Уфы. Экспозиции посвящены развитию города, быту горожан и истории региона.",
+        "latitude": 54.726,
+        "longitude": 55.9476,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tools_-_Museum_of_Ufa_city_history.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Tools_-_Museum_of_Ufa_city_history.jpg",
+        "photoCredit": "Автор: Лапоть",
+        "photoLicense": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-05",
+        "name": "Дом-музей С. Т. Аксакова",
+        "description": "Мемориальный дом в Уфе, связанный с детскими годами писателя Сергея Аксакова. Здание является объектом культурного наследия.",
+        "latitude": 54.7217,
+        "longitude": 55.9493,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%A1._%D0%A2._%D0%90%D0%BA%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0.JPG?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%A1._%D0%A2._%D0%90%D0%BA%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0.JPG",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%A1._%D0%A2._%D0%90%D0%BA%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0.JPG",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-06",
+        "name": "Музей семьи Аксаковых в Надеждино",
+        "description": "Музейный комплекс в селе Надеждино Белебеевского района, посвящённый семье писателя Сергея Аксакова и истории усадьбы.",
+        "latitude": 54.7,
+        "longitude": 54.1,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_%D0%91%D0%B5%D0%BB%D0%B5%D0%B1%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD_%D1%81.%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B8%D0%BD%D0%BE_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D1%81%D0%B5%D0%BC%D1%8C%D0%B8_%D0%90%D0%BA%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B%D1%85.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_%D0%91%D0%B5%D0%BB%D0%B5%D0%B1%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD_%D1%81.%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B8%D0%BD%D0%BE_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D1%81%D0%B5%D0%BC%D1%8C%D0%B8_%D0%90%D0%BA%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B%D1%85.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BA%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD_%D0%91%D0%B5%D0%BB%D0%B5%D0%B1%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD_%D1%81.%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B8%D0%BD%D0%BE_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D1%81%D0%B5%D0%BC%D1%8C%D0%B8_%D0%90%D0%BA%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B%D1%85.jpg",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-07",
+        "name": "Музей Салавата Юлаева в Малоязе",
+        "description": "Музей в селе Малояз, посвящённый жизни и исторической памяти национального героя Салавата Юлаева.",
+        "latitude": 55.1796,
+        "longitude": 58.156464,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Salavat_Yulayev_museum_in_Maloyaz.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Salavat_Yulayev_museum_in_Maloyaz.jpg",
+        "photoCredit": "Автор: Visem",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-08",
+        "name": "Мемориальный дом-музей Мажита Гафури",
+        "description": "Музей в Уфе, посвящённый писателю Мажиту Гафури. В экспозиции представлены материалы о его жизни и литературной деятельности.",
+        "latitude": 54.722764,
+        "longitude": 55.936439,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%B6%D0%B8%D1%82%D0%B0_%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_%D0%B2_%D0%A3%D1%84%D0%B5.JPG?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%B6%D0%B8%D1%82%D0%B0_%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_%D0%B2_%D0%A3%D1%84%D0%B5.JPG",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%B6%D0%B8%D1%82%D0%B0_%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_%D0%B2_%D0%A3%D1%84%D0%B5.JPG",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-09",
+        "name": "Дом-музей Мажита Гафури в Зилим-Караново",
+        "description": "Мемориальный музей в селе Зилим-Караново, связанном с жизнью и творчеством Мажита Гафури.",
+        "latitude": 54.35,
+        "longitude": 56.35,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%B6%D0%B8%D1%82%D0%B0_%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_%D0%B2_%D0%97%D0%B8%D0%BB%D0%B8%D0%BC-%D0%9A%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.jpg?width=1280",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%B6%D0%B8%D1%82%D0%B0_%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_%D0%B2_%D0%97%D0%B8%D0%BB%D0%B8%D0%BC-%D0%9A%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.jpg",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%B6%D0%B8%D1%82%D0%B0_%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_%D0%B2_%D0%97%D0%B8%D0%BB%D0%B8%D0%BC-%D0%9A%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE.jpg",
+        "tags": [
+            "музей",
+            "история",
+            "культура"
+        ]
+    },
+    {
+        "id": "museums-10",
+        "name": "Республиканский музей боевой славы",
+        "description": "Музей в Уфе, посвящённый военной истории и участию жителей Башкортостана в защите страны. Экспозиция включает документы, фотографии и памятные предметы.",
+        "latitude": 54.8178,
+        "longitude": 56.0645,
+        "category": "museums",
+        "categoryLabel": "Музеи",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9_%D1%81%D0%BB%D0%B0%D0%B2%D1%8B.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9_%D1%81%D0%BB%D0%B0%D0%B2%D1%8B.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9_%D1%81%D0%BB%D0%B0%D0%B2%D1%8B.jpg",
+        "address": "Уфа, парк Победы",
+        "tags": [
+            "музей",
+            "история",
+            "военная история"
+        ]
+    },
+    {
+        "id": "monuments-01",
+        "name": "Памятник Салавату Юлаеву",
+        "description": "Конная статуя национального героя Башкортостана на высоком берегу Белой в Уфе — один из главных символов города.",
+        "latitude": 54.7183,
+        "longitude": 55.9261,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa._Monument_to_Salavat_Yulaev.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ufa._Monument_to_Salavat_Yulaev.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa._Monument_to_Salavat_Yulaev.jpg",
+        "tags": [
+            "памятник",
+            "история",
+            "символ Уфы"
+        ],
+        "isPopular": true,
+        "popularRank": 7
+    },
+    {
+        "id": "monuments-02",
+        "name": "Монумент Дружбы",
+        "description": "Монумент в исторической части Уфы, установленный в честь 400-летия добровольного вхождения Башкирии в состав Русского государства.",
+        "latitude": 54.7115,
+        "longitude": 55.9635,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument_of_Friendship_in_Ufa_(March_2025)_-0.jpg?width=1280",
+        "photoCredit": "Vyacheslav Bukharov",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Monument_of_Friendship_in_Ufa_(March_2025)_-0.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Monument_of_Friendship_in_Ufa_(March_2025)_-0.jpg",
+        "tags": [
+            "монумент",
+            "история",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-03",
+        "name": "Памятник Мустаю Кариму",
+        "description": "Памятник народному поэту Башкортостана в центре Уфы, рядом с деловым и культурным кварталом города.",
+        "latitude": 54.7316,
+        "longitude": 55.9467,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mustai_Karim_monument,_Ufa_(2).jpg?width=1280",
+        "photoCredit": "Shadowzpaev",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Mustai_Karim_monument,_Ufa_(2).jpg",
+        "tags": [
+            "памятник",
+            "литература",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-04",
+        "name": "Памятник Минигали Шаймуратову",
+        "description": "Монумент генерал-майору Минигали Шаймуратову на Советской площади в Уфе, открытый в 2022 году.",
+        "latitude": 54.7219,
+        "longitude": 55.9482,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%A8%D0%B0%D0%B9%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%83.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%A8%D0%B0%D0%B9%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%83.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%A8%D0%B0%D0%B9%D0%BC%D1%83%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%83.jpg",
+        "tags": [
+            "памятник",
+            "история",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-05",
+        "name": "Памятник Мифтахетдину Акмулле",
+        "description": "Памятник башкирскому поэту-просветителю Мифтахетдину Акмулле возле Башкирского государственного педагогического университета.",
+        "latitude": 54.7214,
+        "longitude": 55.9336,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9C._%D0%90%D0%BA%D0%BC%D1%83%D0%BB%D0%BB%D0%B5,_%D0%A3%D1%84%D0%B0.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9C._%D0%90%D0%BA%D0%BC%D1%83%D0%BB%D0%BB%D0%B5,_%D0%A3%D1%84%D0%B0.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9C._%D0%90%D0%BA%D0%BC%D1%83%D0%BB%D0%BB%D0%B5,_%D0%A3%D1%84%D0%B0.jpg",
+        "tags": [
+            "памятник",
+            "литература",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-06",
+        "name": "Памятник Александру Матросову",
+        "description": "Памятник Герою Советского Союза Александру Матросову в Ленинском парке Уфы.",
+        "latitude": 54.718,
+        "longitude": 55.9428,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%9C%D0%B0%D1%82%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D1%83_%D0%A3%D1%84%D0%B0.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%9C%D0%B0%D1%82%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D1%83_%D0%A3%D1%84%D0%B0.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%9C%D0%B0%D1%82%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D1%83_%D0%A3%D1%84%D0%B0.jpg",
+        "tags": [
+            "памятник",
+            "история",
+            "парк"
+        ]
+    },
+    {
+        "id": "monuments-07",
+        "name": "Фонтан «Семь девушек»",
+        "description": "Скульптурная композиция и фонтан в Театральном сквере Уфы, посвящённые башкирскому народному сказанию.",
+        "latitude": 54.717,
+        "longitude": 55.945,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Seven_Girls_fountain_Ufa_02.jpg?width=1280",
+        "photoCredit": "Sealle",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Seven_Girls_fountain_Ufa_02.jpg",
+        "tags": [
+            "скульптура",
+            "фонтан",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-08",
+        "name": "Памятник героям Октябрьской революции и Гражданской войны",
+        "description": "Мемориальный комплекс в Уфе, посвящённый событиям революции и Гражданской войны.",
+        "latitude": 54.732,
+        "longitude": 55.958,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B3%D0%B5%D1%80%D0%BE%D1%8F%D0%BC_%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8_%D0%B8_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B._%D0%92%D0%B8%D0%B4_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0..jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B3%D0%B5%D1%80%D0%BE%D1%8F%D0%BC_%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8_%D0%B8_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B._%D0%92%D0%B8%D0%B4_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0..jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B3%D0%B5%D1%80%D0%BE%D1%8F%D0%BC_%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8_%D0%B8_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B._%D0%92%D0%B8%D0%B4_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0..jpg",
+        "tags": [
+            "мемориал",
+            "история",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-09",
+        "name": "Памятник Загиру Исмагилову",
+        "description": "Памятник композитору Загиру Исмагилову в Уфе, связанному с развитием башкирской музыкальной культуры.",
+        "latitude": 54.719,
+        "longitude": 55.944,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B0%D0%B3%D0%B8%D1%80%D1%83_%D0%98%D1%81%D0%BC%D0%B0%D0%B3%D0%B8%D0%BB%D0%BE%D0%B2%D1%83.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B0%D0%B3%D0%B8%D1%80%D1%83_%D0%98%D1%81%D0%BC%D0%B0%D0%B3%D0%B8%D0%BB%D0%BE%D0%B2%D1%83.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B0%D0%B3%D0%B8%D1%80%D1%83_%D0%98%D1%81%D0%BC%D0%B0%D0%B3%D0%B8%D0%BB%D0%BE%D0%B2%D1%83.jpg",
+        "tags": [
+            "памятник",
+            "музыка",
+            "Уфа"
+        ]
+    },
+    {
+        "id": "monuments-10",
+        "name": "Памятник Мажиту Гафури",
+        "description": "Скульптурный памятник писателю и поэту Мажиту Гафури в Уфе, в городе, где прошла значительная часть его жизни.",
+        "latitude": 54.733,
+        "longitude": 55.96,
+        "category": "monuments",
+        "categoryLabel": "Памятники",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B1%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0_%D0%B4%D1%80%D0%B0%D0%BC%D1%8B_%D0%B8%D0%BC._%D0%9C.%D0%93._%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_01.jpg?width=1280",
+        "photoCredit": "Akonev66",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B1%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0_%D0%B4%D1%80%D0%B0%D0%BC%D1%8B_%D0%B8%D0%BC._%D0%9C.%D0%93._%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B8_01.jpg",
+        "tags": [
+            "памятник",
+            "литература",
+            "Уфа"
+        ],
+        "photoNote": "На странице Commons этот снимок связан с культурным объектом имени М. Гафури; перед публикацией лучше сверить, что он показывает именно нужный памятник."
+    },
+    {
+        "id": "restaurants-01",
+        "name": "Азык-Тулек",
+        "description": "Ресторан современной уфимской кухни с блюдами башкирской и региональной гастрономии.",
+        "latitude": 54.7183,
+        "longitude": 55.9458,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(166).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(166).jpg",
+        "address": "ул. Карла Маркса, 3Б",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "website": "https://azyktulek.ru/",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-02",
+        "name": "Дуслык",
+        "description": "Ресторан с блюдами башкирской, татарской и восточной кухни; подходит для знакомства с местной гастрономией.",
+        "latitude": 54.72,
+        "longitude": 55.9476,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(167).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(167).jpg",
+        "address": "ул. Крупской, 9",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "website": "http://duslikufa.ru/",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-03",
+        "name": "Дом башкирской кухни",
+        "description": "Кафе и кулинария с блюдами и выпечкой башкирской и татарской кухни.",
+        "latitude": 54.7288,
+        "longitude": 55.9545,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(184).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(184).jpg",
+        "address": "ул. Революционная, 32",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-04",
+        "name": "Kumpan Terra",
+        "description": "Авторский ресторан, который переосмысливает блюда и вкусы башкирской кухни в современном формате.",
+        "latitude": 54.729,
+        "longitude": 55.9625,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(226).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(226).jpg",
+        "address": "ул. 50-летия Октября, 20",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "website": "https://kumpan.ru/",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-05",
+        "name": "Аджикинежаль",
+        "description": "Ресторан грузинской и кавказской кухни с хинкали, хачапури и блюдами на гриле.",
+        "latitude": 54.7255,
+        "longitude": 55.945,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(262).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(262).jpg",
+        "address": "ул. Коммунистическая, 45",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-06",
+        "name": "Honey",
+        "description": "Авторский ресторан в центре Уфы с современной подачей блюд.",
+        "latitude": 54.728,
+        "longitude": 55.951,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90_%D0%BA%D0%B0%D1%84%D0%B5.JPG?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%90_%D0%BA%D0%B0%D1%84%D0%B5.JPG",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%90_%D0%BA%D0%B0%D1%84%D0%B5.JPG",
+        "address": "ул. Октябрьской Революции, 78",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-07",
+        "name": "Aibat Hallyar",
+        "description": "Бистро в Уфе с блюдами домашней и региональной кухни.",
+        "latitude": 54.727,
+        "longitude": 55.951,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(166).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(166).jpg",
+        "address": "ул. Свердлова, 100",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-08",
+        "name": "Ресторан «Башкирия»",
+        "description": "Ресторан при гостинице «Башкирия» на центральной улице города.",
+        "latitude": 54.725,
+        "longitude": 55.947,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(167).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(167).jpg",
+        "address": "ул. Ленина, 25/29",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-09",
+        "name": "NEFT Lounge",
+        "description": "Ресторанный проект в центре Уфы с современной кухней и лаунж-форматом.",
+        "latitude": 54.724,
+        "longitude": 55.947,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(184).jpg?width=1280",
+        "photoCredit": "Jonix Axelson",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa,_Republic_of_Bashkortostan,_Russia_-_panoramio_(184).jpg",
+        "address": "ул. Цюрупы, 16",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "restaurants-10",
+        "name": "Kartatay",
+        "description": "Городское кафе-ресторан в Уфе; подходит для знакомства с локальными блюдами и повседневного обеда.",
+        "latitude": 54.745,
+        "longitude": 56.0,
+        "category": "restaurants",
+        "categoryLabel": "Рестораны и кафе",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90_%D0%BA%D0%B0%D1%84%D0%B5.JPG?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%90_%D0%BA%D0%B0%D1%84%D0%B5.JPG",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%90_%D0%BA%D0%B0%D1%84%D0%B5.JPG",
+        "address": "проспект Октября, 4/1",
+        "district": "Уфа",
+        "tags": [
+            "кафе",
+            "еда",
+            "Уфа"
+        ],
+        "priceLevel": "₽₽",
+        "photoNote": "Общий снимок заведения общепита в Уфе из Wikimedia Commons; это не подтверждённая фотография именно указанного ресторана."
+    },
+    {
+        "id": "parks-01",
+        "name": "Парк имени Ивана Якутова",
+        "description": "Городской парк с прогулочными дорожками, озером Солдатским и детской железной дорогой.",
+        "latitude": 54.7403,
+        "longitude": 55.9511,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yakutov_Park_entrance.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Yakutov_Park_entrance.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Yakutov_Park_entrance.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-02",
+        "name": "Парк «Кашкадан»",
+        "description": "Парк в микрорайоне Сипайлово вокруг озера Кашкадан; здесь есть прогулочные зоны и места отдыха.",
+        "latitude": 54.805,
+        "longitude": 56.064,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kashkadan_Park_-_Ufa.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kashkadan_Park_-_Ufa.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Kashkadan_Park_-_Ufa.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-03",
+        "name": "Сад имени С. Т. Аксакова",
+        "description": "Исторический городской сад в центре Уфы с прудом, аллеями и тихими местами для прогулок.",
+        "latitude": 54.7193,
+        "longitude": 55.953,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa._S._T._Aksakov_Garden.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ufa._S._T._Aksakov_Garden.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa._S._T._Aksakov_Garden.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-04",
+        "name": "Ботанический сад-институт УФИЦ РАН",
+        "description": "Научная и природная территория с коллекциями растений, оранжереями и прогулочными участками.",
+        "latitude": 54.74,
+        "longitude": 56.0,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%B2_%D0%A3%D1%84%D0%B5.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%B2_%D0%A3%D1%84%D0%B5.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%B2_%D0%A3%D1%84%D0%B5.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-05",
+        "name": "Парк Победы",
+        "description": "Мемориальный парк на северной возвышенности Уфы с прогулочными дорожками, военной техникой и панорамой Белой.",
+        "latitude": 54.8228,
+        "longitude": 56.0572,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Victory_Park_in_Ufa_(March_2025)_-0.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Victory_Park_in_Ufa_(March_2025)_-0.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Victory_Park_in_Ufa_(March_2025)_-0.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-06",
+        "name": "Сад имени Салавата Юлаева",
+        "description": "Исторический сад на высоком берегу Белой с аллеями и видовыми площадками.",
+        "latitude": 54.7131,
+        "longitude": 55.9514,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa._The_garden_of_Salavat_Yulaev_(N._K._Krupskaya)._Landscape.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ufa._The_garden_of_Salavat_Yulaev_(N._K._Krupskaya)._Landscape.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa._The_garden_of_Salavat_Yulaev_(N._K._Krupskaya)._Landscape.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-07",
+        "name": "Парк имени Мажита Гафури",
+        "description": "Крупный городской парк Уфы с аттракционами, аллеями и зонами отдыха.",
+        "latitude": 54.773,
+        "longitude": 56.0227,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ufa_Gafuri_park_2022.jpg?width=1280",
+        "photoCredit": "Автор указан на странице файла Wikimedia Commons",
+        "photoLicense": "Лицензия указана на странице файла Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ufa_Gafuri_park_2022.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ufa_Gafuri_park_2022.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ]
+    },
+    {
+        "id": "parks-08",
+        "name": "Ленинский сад",
+        "description": "Небольшой исторический сквер в центральной части Уфы, удобный для короткой прогулки.",
+        "latitude": 54.718,
+        "longitude": 55.942,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenin_Garden_Square,_Ufa.jpg?width=1280",
+        "photoCredit": "Автор неизвестен (историческая фотография)",
+        "photoLicense": "Public domain (Россия)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lenin_Garden_Square,_Ufa.jpg",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Lenin_Garden_Square,_Ufa.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ],
+        "photoNote": "Историческая фотография сквера Ленина на Верхнеторговой площади; страница Commons указывает общественное достояние в России."
+    },
+    {
+        "id": "parks-09",
+        "name": "Нефтехимиков парк",
+        "description": "Зелёная зона в северо-восточной части Уфы с прогулочными дорожками и местами для отдыха.",
+        "latitude": 54.79,
+        "longitude": 56.06,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_Reconstruction_of_the_Neftekhimikov_Park.jpg?width=1280",
+        "photoCredit": "Официальный портал Республики Башкортостан (Bashkortostan.ru)",
+        "photoLicense": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Reconstruction_of_the_Neftekhimikov_Park.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ],
+        "photoNote": "Фотография парка Нефтехимиков в Уфе; авторство и лицензия указаны на странице Commons."
+    },
+    {
+        "id": "parks-10",
+        "name": "Непейцевский дендропарк",
+        "description": "Лесопарковая территория с деревьями и природными тропами в городской черте Уфы.",
+        "latitude": 54.78,
+        "longitude": 56.01,
+        "category": "parks",
+        "categoryLabel": "Парки",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B5%D0%BF%D0%B5%D0%B9%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%B0%D1%80%D0%BA.jpg?width=1280",
+        "photoCredit": "Управление по государственной охране объектов культурного наследия Республики Башкортостан",
+        "photoLicense": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D0%BF%D0%B5%D0%B9%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+        "district": "Уфа",
+        "tags": [
+            "парк",
+            "прогулка",
+            "отдых"
+        ],
+        "photoNote": "Фотография Непейцевского дендропарка; авторство и лицензия указаны на странице Commons."
+    }
+]
