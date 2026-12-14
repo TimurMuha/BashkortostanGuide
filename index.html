@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0,
+          maximum-scale=1.0, user-scalable=no">
+
+    <meta name="theme-color" content="#eff8f4">
+
+    <title>Гид по Башкортостану</title>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script src="./js/app.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- ГЛАВНАЯ -->
+
+    <main id="homeView" class="page-view active">
+
+        <!-- ГЛАВНОЕ ФОТО И ПОИСК -->
+
+        <section class="hero">
+
+            <img id="heroImage"
+                 class="hero-image"
+                 src=""
+                 alt="Природа Башкортостана">
+
+            <div class="hero-overlay">
+
+                <div class="hero-search">
+
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m16 16 4 4"></path>
+                    </svg>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Поиск мест и достопримечательностей..."
+                    >
+
+                    <button id="clearSearchButton"
+                            type="button"
+                            aria-label="Очистить поиск">
+                        ×
+                    </button>
+
+                </div>
+
+                <div class="hero-content">
+
+                    <p class="hero-eyebrow">
+                        ПРИРОДА · КУЛЬТУРА · ВПЕЧАТЛЕНИЯ
+                    </p>
+
+                    <h1>
+                        Открой<br>
+                        Башкортостан
+                    </h1>
+
+                    <p class="hero-description">
+                        Открой для себя красоту родного края.
+                        Находи интересные места и планируй путешествия.
+                    </p>
+
+                    <span id="locationBadge"
+                          class="location-badge"
+                          hidden>
+                        Геопозиция получена
+                    </span>
+
+                </div>
+
+                <span class="hero-caption">
+                    ТВОЁ ПУТЕШЕСТВИЕ НАЧИНАЕТСЯ ЗДЕСЬ
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ПОПУЛЯРНЫЕ МЕСТА -->
+
+        <section class="content-section">
+
+            <div class="section-header">
+
+                <div>
+                    <p class="section-eyebrow">
+                        ОТКРОЙ НОВЫЕ МЕСТА
+                    </p>
+
+                    <h2 id="placesHeading">
+                        Популярные места
+                    </h2>
+                </div>
+
+                <div class="section-actions">
+
+                    <div class="carousel-controls">
+
+                        <button
+                            class="carousel-arrow"
+                            id="popularPrevButton"
+                            type="button"
+                            aria-label="Предыдущие места"
+                            aria-controls="popularPlaces"
+                            disabled
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="m15 18-6-6 6-6"></path>
+                            </svg>
+                        </button>
+
+                        <button
+                            class="carousel-arrow"
+                            id="popularNextButton"
+                            type="button"
+                            aria-label="Следующие места"
+                            aria-controls="popularPlaces"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg>
+                        </button>
+
+                    </div>
+
+                    <button class="all-button"
+                            id="popularAllButton"
+                            type="button">
+                        Все <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="horizontal-scroll" id="popularPlaces">
+            </div>
+
+            <div class="empty-message"
+                 id="placesEmpty"
+                 hidden>
+
+                <h3>Ничего не найдено</h3>
+
+                <p>
+                    Попробуй изменить поисковый запрос.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- КАТЕГОРИИ -->
+
+        <section class="content-section categories-section">
+
+            <div class="section-header">
+
+                <div>
+                    <p class="section-eyebrow">
+                        ВЫБИРАЙ ПО ИНТЕРЕСАМ
+                    </p>
+
+                    <h2>Категории</h2>
+                </div>
+
+                <button class="all-button"
+                        id="allCategoriesButton"
+                        type="button">
+                    Все <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="category-grid" id="categoryGrid">
+            </div>
+
+        </section>
+
+
+        <!-- ИНФОРМАЦИЯ О ФОТОГРАФИЯХ -->
+
+        <footer class="photo-credits">
+            Фотографии предоставлены Wikimedia Commons.
+            Авторы и лицензии указаны в карточках мест.
+        </footer>
+
+    </main>
+
+
+    <!-- КАТАЛОГ -->
+
+    <section id="catalogView"
+             class="page-view"
+             hidden>
+
+        <div class="catalog-page">
+
+            <button id="catalogBackButton"
+                    class="back-button"
+                    type="button">
+                ← Главная
+            </button>
+
+
+            <div class="catalog-title-row">
+
+                <div>
+                    <p class="section-eyebrow">
+                        ИССЛЕДУЙ БАШКОРТОСТАН
+                    </p>
+
+                    <h1>Все места</h1>
+                </div>
+
+                <button id="filtersToggleButton"
+                        class="filter-toggle"
+                        type="button"
+                        aria-expanded="false">
+
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4 6h16M7 12h10M10 18h4"/>
+                    </svg>
+
+                    Фильтры
+
+                </button>
+
+            </div>
+
+
+            <!-- ПОИСК В КАТАЛОГЕ -->
+
+            <div class="catalog-search">
+
+                <input
+                    type="search"
+                    id="catalogSearchInput"
+                    placeholder="Поиск по каталогу..."
+                >
+
+            </div>
+
+
+            <!-- ПАНЕЛЬ ФИЛЬТРОВ -->
+
+            <div class="catalog-filters"
+                 id="catalogFilters"
+                 hidden>
+
+                <div class="filter-field">
+
+                    <label for="catalogCategoryFilter">
+                        Категория
+                    </label>
+
+                    <select id="catalogCategoryFilter">
+
+                        <option value="all">
+                            Все категории
+                        </option>
+
+                        <option value="places">
+                            Достопримечательности
+                        </option>
+
+                        <option value="monuments">
+                            Памятники
+                        </option>
+
+                        <option value="museums">
+                            Музеи
+                        </option>
+
+                        <option value="restaurants">
+                            Рестораны
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="catalogSort">
+                        Сортировка
+                    </label>
+
+                    <select id="catalogSort">
+
+                        <option value="popular">
+                            По популярности
+                        </option>
+
+                        <option value="name">
+                            По названию
+                        </option>
+
+                        <option value="nearest">
+                            Сначала ближайшие
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <p class="filter-hint"
+                   id="locationFilterHint"
+                   hidden>
+
+                    Для сортировки по расстоянию
+                    необходимо отправить геопозицию.
+
+                </p>
+
+
+                <button id="resetCatalogFilters"
+                        class="reset-filters"
+                        type="button">
+
+                    Сбросить фильтры
+
+                </button>
+
+            </div>
+
+
+            <p class="catalog-count"
+               id="catalogResultsCount"></p>
+
+
+            <div class="catalog-grid"
+                 id="catalogGrid"></div>
+
+
+            <div class="empty-message"
+                 id="catalogEmpty"
+                 hidden>
+
+                <h3>Ничего не найдено</h3>
+
+                <p>
+                    Попробуй изменить фильтры или поисковый запрос.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- КАРТА И ПОСТРОЕНИЕ МАРШРУТА -->
+
+    <section id="mapView"
+             class="page-view"
+             hidden>
+
+        <div class="other-page route-page">
+
+            <span class="other-page-label">
+                НАВИГАЦИЯ
+            </span>
+
+            <h1>Построй маршрут</h1>
+
+            <p>
+                Выбери интересное место в Башкортостане и открой маршрут
+                в удобном картографическом сервисе.
+            </p>
+
+
+            <!-- До получения геопозиции маршруты недоступны. -->
+            <div class="route-permission-card" id="routePermissionPanel">
+
+                <div class="route-permission-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/>
+                        <circle cx="12" cy="9" r="2.5"/>
+                    </svg>
+                </div>
+
+                <div class="route-permission-copy">
+                    <h2>Сначала определим твоё местоположение</h2>
+                    <p>
+                        Геолокация нужна, чтобы построить маршрут от тебя
+                        до выбранного места. Без разрешения эта функция
+                        останется недоступной.
+                    </p>
+                </div>
+
+                <button id="requestLocationButton"
+                        class="route-location-button"
+                        type="button">
+                    Разрешить геолокацию
+                </button>
+
+                <p id="locationPermissionMessage"
+                   class="route-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </div>
+
+
+            <!-- Появляется только после получения геопозиции. -->
+            <div id="routePlanner"
+                 class="route-planner"
+                 hidden>
+
+                <div class="route-location-confirmed">
+                    <span class="route-location-dot" aria-hidden="true"></span>
+                    <span id="routeLocationText">Геопозиция получена</span>
+                </div>
+
+                <div class="route-destination-field">
+                    <label for="routeDestinationSelect">
+                        Куда проложить маршрут?
+                    </label>
+
+                    <select id="routeDestinationSelect"
+                            class="route-destination-select">
+                        <option value="">Выберите место назначения</option>
+                    </select>
+
+                    <p class="route-field-hint">
+                        В списке собраны места из каталога приложения.
+                    </p>
+                </div>
+
+
+                <div class="route-provider-section">
+
+                    <div class="section-header route-section-header">
+
+                        <div>
+                            <p class="section-eyebrow">
+                                ВЫБЕРИ УДОБНОЕ ПРИЛОЖЕНИЕ
+                            </p>
+                            <h2>Открыть маршрут</h2>
+                        </div>
+
+                        <div class="carousel-controls">
+
+                            <button id="routePrevButton"
+                                    class="carousel-arrow"
+                                    type="button"
+                                    aria-label="Предыдущий картографический сервис">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="m15 18-6-6 6-6"/>
+                                </svg>
+                            </button>
+
+                            <button id="routeNextButton"
+                                    class="carousel-arrow"
+                                    type="button"
+                                    aria-label="Следующий картографический сервис">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div id="routeProviders"
+                         class="horizontal-scroll route-providers">
+
+                        <button class="route-provider-card"
+                                type="button"
+                                data-provider="2gis"
+                                disabled>
+                            <span class="route-provider-logo route-provider-logo-2gis">2ГИС</span>
+                            <strong>2ГИС</strong>
+                            <span class="route-provider-description">
+                                Подробные карты и маршруты
+                            </span>
+                            <span class="route-provider-action">
+                                Открыть маршрут
+                                <span aria-hidden="true">→</span>
+                            </span>
+                        </button>
+
+                        <button class="route-provider-card"
+                                type="button"
+                                data-provider="yandex"
+                                disabled>
+                            <span class="route-provider-logo route-provider-logo-yandex">Я</span>
+                            <strong>Яндекс Карты</strong>
+                            <span class="route-provider-description">
+                                Маршруты и дорожная обстановка
+                            </span>
+                            <span class="route-provider-action">
+                                Открыть маршрут
+                                <span aria-hidden="true">→</span>
+                            </span>
+                        </button>
+
+                        <button class="route-provider-card"
+                                type="button"
+                                data-provider="google"
+                                disabled>
+                            <span class="route-provider-logo route-provider-logo-google">G</span>
+                            <strong>Google Maps</strong>
+                            <span class="route-provider-description">
+                                Построение маршрута в Google Maps
+                            </span>
+                            <span class="route-provider-action">
+                                Открыть маршрут
+                                <span aria-hidden="true">→</span>
+                            </span>
+                        </button>
+
+                    </div>
+
+                    <p id="routeStatus"
+                       class="route-status"
+                       role="status"
+                       aria-live="polite">
+                        Сначала выберите место назначения.
+                    </p>
+
+                </div>
+
+                <p class="route-privacy-note">
+                    Геопозиция не сохраняется в приложении. При открытии маршрута
+                    координаты передаются выбранному картографическому сервису.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ИЗБРАННОЕ -->
+
+    <section id="favoritesView"
+             class="page-view"
+             hidden>
+
+        <div class="other-page">
+
+            <span class="other-page-label">
+                ТВОИ СОХРАНЁННЫЕ МЕСТА
+            </span>
+
+            <h1>Избранное</h1>
+
+            <p>
+                Здесь будут находиться места,
+                которые ты сохранишь.
+            </p>
+
+            <div id="favoritesGrid"
+                 class="favorites-grid"></div>
+
+            <div id="favoritesEmpty"
+                 class="empty-message">
+
+                <h3>Пока здесь пусто</h3>
+
+                <p>
+                    Нажимай на сердечко в карточках мест,
+                    чтобы добавлять их в избранное.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ПРОФИЛЬ -->
+
+    <section id="profileView"
+             class="page-view"
+             hidden>
+
+        <div class="other-page">
+
+            <span class="other-page-label">
+                ТВОЙ ПРОФИЛЬ
+            </span>
+
+            <h1>Профиль</h1>
+
+            <p>
+                Здесь появятся настройки приложения
+                и информация о пользователе.
+            </p>
+
+            <div class="placeholder-icon">
+
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
+                </svg>
+
+            </div>
+
+            <span class="development-label">
+                Раздел находится в разработке
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- НИЖНЯЯ НАВИГАЦИЯ -->
+
+    <nav class="bottom-nav">
+
+        <button class="nav-item active"
+                data-tab="home"
+                type="button">
+
+            <svg viewBox="0 0 24 24">
+                <path d="m3 10 9-7 9 7"/>
+                <path d="M5 9v12h14V9"/>
+                <path d="M9 21v-7h6v7"/>
+            </svg>
+
+            <span>Главная</span>
+
+        </button>
+
+
+        <button class="nav-item"
+                data-tab="map"
+                type="button">
+
+            <svg viewBox="0 0 24 24">
+                <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/>
+                <path d="M9 3v15M15 6v15"/>
+            </svg>
+
+            <span>Карта</span>
+
+        </button>
+
+
+        <button class="nav-item"
+                data-tab="favorites"
+                type="button">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/>
+            </svg>
+
+            <span>Избранное</span>
+
+        </button>
+
+
+        <button class="nav-item"
+                data-tab="profile"
+                type="button">
+
+            <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
+            </svg>
+
+            <span>Профиль</span>
+
+        </button>
+
+    </nav>
+
+
+    <!-- ПОДРОБНОСТИ О МЕСТЕ -->
+
+    <dialog class="place-dialog"
+            id="placeDialog">
+
+        <div class="dialog-header">
+
+            <span>ИНФОРМАЦИЯ О МЕСТЕ</span>
+
+            <button type="button"
+                    id="closeDialogButton">
+                Назад
+            </button>
+
+        </div>
+
+        <img id="dialogImage"
+             src=""
+             alt="">
+
+        <div class="dialog-content">
+
+            <span class="place-category"
+                  id="dialogCategory"></span>
+
+            <h2 id="dialogTitle"></h2>
+
+            <p id="dialogDescription"></p>
+
+            <p class="dialog-distance"
+               id="dialogDistance"></p>
+
+            <p class="dialog-photo-credit"
+               id="dialogPhotoCredit"></p>
+
+        </div>
+
+    </dialog>
+
+</div>
+
+</body>
+</html>
