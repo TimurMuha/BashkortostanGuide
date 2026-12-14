@@ -272,27 +272,16 @@
                     </label>
 
                     <select id="catalogCategoryFilter">
-
-                        <option value="all">
-                            Все категории
-                        </option>
-
-                        <option value="places">
-                            Достопримечательности
-                        </option>
-
-                        <option value="monuments">
-                            Памятники
-                        </option>
-
-                        <option value="museums">
-                            Музеи
-                        </option>
-
-                        <option value="restaurants">
-                            Рестораны
-                        </option>
-
+                        <option value="all">Все категории</option>
+                        <option value="places">Достопримечательности</option>
+                        <option value="lakes">Озёра</option>
+                        <option value="waterfalls">Водопады и источники</option>
+                        <option value="caves">Пещеры</option>
+                        <option value="reserves">Заповедники и природные парки</option>
+                        <option value="museums">Музеи</option>
+                        <option value="monuments">Памятники</option>
+                        <option value="restaurants">Рестораны и кафе</option>
+                        <option value="parks">Парки</option>
                     </select>
 
                 </div>
@@ -369,6 +358,56 @@
     </section>
 
 
+
+    <!-- ОТДЕЛЬНАЯ СТРАНИЦА МЕСТА -->
+    <section id="placeDetailsView" class="page-view" hidden>
+        <div class="detail-page">
+            <button id="detailBackButton" class="back-button" type="button">← Назад</button>
+            <article class="detail-card">
+                <div class="detail-photo-wrap">
+                    <img id="detailImage" src="" alt="">
+                    <span class="detail-photo-placeholder" id="detailPhotoPlaceholder" hidden>Изображение временно недоступно</span>
+                </div>
+                <div class="detail-content">
+                    <span class="place-category" id="detailCategory"></span>
+                    <h1 id="detailTitle"></h1>
+                    <div class="detail-rating-row">
+                        <span id="detailRatingInfo">Рейтинг появится после подключения общей системы оценок</span>
+                        <span id="detailDistanceInfo"></span>
+                    </div>
+                    <p id="detailDescription" class="detail-description"></p>
+                    <section class="detail-summary">
+                        <h2>Краткая сводка</h2>
+                        <div id="detailSummaryTags" class="detail-tags"></div>
+                    </section>
+                    <div class="detail-facts">
+                        <div><span>Район</span><strong id="detailDistrict"></strong></div>
+                        <div><span>Стоимость</span><strong id="detailCost"></strong></div>
+                        <div><span>Адрес</span><strong id="detailAddress"></strong></div>
+                        <div><span>Сайт</span><strong id="detailWebsite"></strong></div>
+                    </div>
+                    <p id="detailVisitNote" class="detail-visit-note"></p>
+                    <p id="detailPhotoCredit" class="detail-photo-credit"></p>
+                    <button id="routeFromDetailButton" class="detail-route-button" type="button">Построить маршрут к этому месту →</button>
+                    <section class="reviews-section">
+                        <div class="reviews-heading">
+                            <div><p class="section-eyebrow">ОПЫТ ПОСЕТИТЕЛЕЙ</p><h2>Отзывы</h2></div>
+                            <span id="reviewsCount" class="reviews-count">0</span>
+                        </div>
+                        <p id="reviewsEmpty" class="reviews-empty">Пока отзывов нет. Можешь оставить первый!</p>
+                        <div id="reviewsList" class="reviews-list"></div>
+                        <form id="reviewForm" class="review-form">
+                            <label for="reviewTextInput">Оставить отзыв</label>
+                            <textarea id="reviewTextInput" minlength="5" maxlength="500" rows="4" required placeholder="Поделись впечатлениями об этом месте..."></textarea>
+                            <div class="review-form-footer"><span>От 5 до 500 символов</span><button type="submit" class="filter-toggle">Опубликовать</button></div>
+                            <p class="review-storage-note">Отзывы сохраняются только в этом браузере или на этом устройстве. У других пользователей они не отображаются.</p>
+                        </form>
+                    </section>
+                </div>
+            </article>
+        </div>
+    </section>
+
     <!-- КАРТА И ПОСТРОЕНИЕ МАРШРУТА -->
 
     <section id="mapView"
@@ -433,18 +472,21 @@
                 </div>
 
                 <div class="route-destination-field">
-                    <label for="routeDestinationSelect">
-                        Куда проложить маршрут?
-                    </label>
-
-                    <select id="routeDestinationSelect"
-                            class="route-destination-select">
+                    <label for="routeDestinationSearch">Найти место назначения</label>
+                    <input id="routeDestinationSearch" class="route-destination-search" type="search" placeholder="Например, гора Иремель или озеро..." autocomplete="off">
+                    <div class="route-destination-toolbar">
+                        <p class="route-field-hint">Выбери карточку ниже или открой избранные места.</p>
+                        <button id="routeDestinationFavButton" class="route-favorites-toggle" type="button" aria-pressed="false">♡ Избранное</button>
+                    </div>
+                    <div class="route-destination-carousel-wrap">
+                        <button id="routeDestinationPrevButton" class="carousel-arrow" type="button" aria-label="Предыдущие места">‹</button>
+                        <div id="routeDestinationCards" class="route-destination-cards" aria-live="polite"></div>
+                        <button id="routeDestinationNextButton" class="carousel-arrow" type="button" aria-label="Следующие места">›</button>
+                    </div>
+                    <p id="routeDestinationEmpty" class="route-field-hint" hidden>Подходящих мест не найдено. Проверь поиск или добавь места в избранное.</p>
+                    <select id="routeDestinationSelect" class="route-destination-select route-select-accessible" aria-label="Выбранное место назначения">
                         <option value="">Выберите место назначения</option>
                     </select>
-
-                    <p class="route-field-hint">
-                        В списке собраны места из каталога приложения.
-                    </p>
                 </div>
 
 
@@ -596,38 +638,52 @@
 
     <!-- ПРОФИЛЬ -->
 
-    <section id="profileView"
-             class="page-view"
-             hidden>
-
-        <div class="other-page">
-
-            <span class="other-page-label">
-                ТВОЙ ПРОФИЛЬ
-            </span>
-
-            <h1>Профиль</h1>
-
-            <p>
-                Здесь появятся настройки приложения
-                и информация о пользователе.
-            </p>
-
-            <div class="placeholder-icon">
-
-                <svg viewBox="0 0 24 24">
-                    <circle cx="12" cy="8" r="4"/>
-                    <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
-                </svg>
-
+    
+    <!-- РАБОЧИЙ ЛОКАЛЬНЫЙ ПРОФИЛЬ -->
+    <section id="profileView" class="page-view" hidden>
+        <div class="profile-page">
+            <div class="profile-heading">
+                <p class="section-eyebrow">ТВОЙ ЛИЧНЫЙ КАБИНЕТ</p>
+                <h1>Профиль</h1>
+                <p>Информация об аккаунте, сохранённых местах и твоих отзывах.</p>
             </div>
-
-            <span class="development-label">
-                Раздел находится в разработке
-            </span>
-
+            <section class="profile-user-card">
+                <div class="profile-user-main">
+                    <div class="profile-avatar-wrap">
+                        <img id="profileAvatar" class="profile-avatar-image" src="" alt="Аватар профиля" hidden>
+                        <div id="profileAvatarFallback" class="profile-avatar-fallback">Г</div>
+                    </div>
+                    <div class="profile-user-data">
+                        <h2 id="profileName">Гость</h2>
+                        <p id="profileUsername">Открой приложение через Telegram</p>
+                        <span id="profileConnectionStatus" class="profile-status">Гостевой режим</span>
+                    </div>
+                </div>
+                <div class="profile-stats">
+                    <div class="profile-stat"><strong id="profileFavoritesCount">0</strong><span>Избранное</span></div>
+                    <div class="profile-stat"><strong id="profileReviewsCount">0</strong><span>Мои отзывы</span></div>
+                    <div class="profile-stat"><strong id="profilePlacesCount">0</strong><span>Мест в каталоге</span></div>
+                </div>
+            </section>
+            <form id="profileForm" class="profile-edit-form">
+                <div>
+                    <p class="section-eyebrow">НАСТРОЙКИ</p>
+                    <h2>Имя в приложении</h2>
+                    <p class="profile-form-description">Можно задать имя, которое будет отображаться рядом с твоими отзывами.</p>
+                </div>
+                <label for="profileDisplayNameInput">Отображаемое имя</label>
+                <input id="profileDisplayNameInput" type="text" maxlength="32" placeholder="По умолчанию имя из Telegram" autocomplete="nickname">
+                <p class="profile-form-hint">Имя сохраняется только на этом устройстве. Имя в самом Telegram не изменится.</p>
+                <button class="profile-save-button" type="submit">Сохранить имя</button>
+                <p id="profileSaveStatus" class="profile-save-status" role="status" aria-live="polite"></p>
+            </form>
+            <button id="profileResetButton" class="profile-reset-button" type="button">Вернуть имя из Telegram</button>
+            <section class="profile-info-card">
+                <h2>Как работает профиль</h2>
+                <p>Имя, избранное и отзывы хранятся локально на этом устройстве. При открытии через Telegram приложение может показать имя, username и фотографию профиля Telegram.</p>
+                <p>Локальные данные не синхронизируются между устройствами и не видны другим пользователям.</p>
+            </section>
         </div>
-
     </section>
 
 

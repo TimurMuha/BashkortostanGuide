@@ -1601,3 +1601,540 @@ async function loadPlaces() {
 // ========================================
 
 loadPlaces();
+
+
+// =====================================================================
+// ВОССТАНОВЛЕННЫЕ ФУНКЦИИ: ОТДЕЛЬНАЯ СТРАНИЦА МЕСТА, ОТЗЫВЫ И ПРОФИЛЬ
+// Профиль и отзывы намеренно остаются локальными (localStorage).
+// =====================================================================
+
+let restoreDetailReturnPage = "home";
+let restoreCurrentDetailPlaceId = null;
+let restoreProfileSettings = {};
+let restoreRouteFavoritesOnly = false;
+
+const restoreTelegramUser = telegramApp?.initDataUnsafe?.user || null;
+const restoreProfileOwnerKey = restoreTelegramUser?.id
+    ? String(restoreTelegramUser.id)
+    : "guest";
+const restoreProfileStorageKey = `bashkortostanProfile_${restoreProfileOwnerKey}`;
+
+function restoreReadProfileSettings() {
+    try {
+        const value = JSON.parse(localStorage.getItem(restoreProfileStorageKey) || "{}");
+        return value && typeof value === "object" ? value : {};
+    } catch (error) {
+        console.warn("Не удалось прочитать профиль:", error);
+        return {};
+    }
+}
+restoreProfileSettings = restoreReadProfileSettings();
+
+function restoreProfileName() {
+    const custom = String(restoreProfileSettings.displayName || "").trim();
+    if (custom) return custom;
+    if (!restoreTelegramUser) return "Гость";
+    return [restoreTelegramUser.first_name, restoreTelegramUser.last_name].filter(Boolean).join(" ") || "Пользователь Telegram";
+}
+
+function restoreInitials(value) {
+    return String(value || "Гость").trim().split(/\s+/).filter(Boolean).slice(0, 2).map(part => part[0]).join("").toLocaleUpperCase("ru") || "Г";
+}
+
+function restoreReadReviewStore() {
+    try {
+        const value = JSON.parse(localStorage.getItem("bashkortostanReviews") || "{}");
+        return value && typeof value === "object" ? value : {};
+    } catch (error) {
+        console.warn("Не удалось прочитать отзывы:", error);
+        return {};
+    }
+}
+
+function restoreMyReviewCount() {
+    const store = restoreReadReviewStore();
+    return Object.values(store).reduce((total, list) => {
+        if (!Array.isArray(list)) return total;
+        return total + list.filter(review => review && review.authorKey === restoreProfileOwnerKey).length;
+    }, 0);
+}
+
+function renderProfile() {
+    const name = restoreProfileName();
+    const nameNode = document.getElementById("profileName");
+    const usernameNode = document.getElementById("profileUsername");
+    const statusNode = document.getElementById("profileConnectionStatus");
+    const avatar = document.getElementById("profileAvatar");
+    const fallback = document.getElementById("profileAvatarFallback");
+    const favoritesCount = document.getElementById("profileFavoritesCount");
+    const reviewsCountNode = document.getElementById("profileReviewsCount");
+    const placesCount = document.getElementById("profilePlacesCount");
+    const nameInput = document.getElementById("profileDisplayNameInput");
+    if (!nameNode) return;
+
+    nameNode.textContent = name;
+    usernameNode.textContent = restoreTelegramUser?.username
+        ? `@${restoreTelegramUser.username}`
+        : restoreTelegramUser ? "Аккаунт Telegram" : "Гостевой просмотр — открой Mini App через Telegram";
+    statusNode.textContent = restoreTelegramUser ? "Данные Telegram получены" : "Гостевой режим";
+    statusNode.classList.toggle("is-connected", Boolean(restoreTelegramUser));
+    favoritesCount.textContent = String(favoriteIds.size);
+    reviewsCountNode.textContent = String(restoreMyReviewCount());
+    placesCount.textContent = String(allPlaces.length);
+    nameInput.value = String(restoreProfileSettings.displayName || "");
+
+    const photo = typeof restoreTelegramUser?.photo_url === "string" ? restoreTelegramUser.photo_url : "";
+    if (photo) {
+        avatar.src = photo;
+        avatar.hidden = false;
+        fallback.hidden = true;
+    } else {
+        avatar.removeAttribute("src");
+        avatar.hidden = true;
+        fallback.hidden = false;
+    }
+    fallback.textContent = restoreInitials(name);
+}
+
+function restoreRenderReviews(placeId) {
+    const store = restoreReadReviewStore();
+    const reviews = Array.isArray(store[placeId]) ? store[placeId] : [];
+    const count = document.getElementById("reviewsCount");
+    const empty = document.getElementById("reviewsEmpty");
+    const list = document.getElementById("reviewsList");
+    count.textContent = String(reviews.length);
+    empty.hidden = reviews.length > 0;
+    list.replaceChildren();
+
+    reviews.forEach((review, index) => {
+        const card = document.createElement("article");
+        card.className = "review-card";
+        const header = document.createElement("div");
+        header.className = "review-card-header";
+        const author = document.createElement("strong");
+        author.textContent = review.author || "Гость";
+        const date = document.createElement("span");
+        date.textContent = review.date || "";
+        header.append(author, date);
+
+        if (review.authorKey === restoreProfileOwnerKey) {
+            const remove = document.createElement("button");
+            remove.type = "button";
+            remove.className = "review-delete-button";
+            remove.textContent = "Удалить";
+            remove.addEventListener("click", () => {
+                if (!window.confirm("Удалить свой отзыв?")) return;
+                const fresh = restoreReadReviewStore();
+                if (!Array.isArray(fresh[placeId])) return;
+                const target = fresh[placeId][index];
+                if (!target || target.authorKey !== restoreProfileOwnerKey) return;
+                fresh[placeId].splice(index, 1);
+                try {
+                    localStorage.setItem("bashkortostanReviews", JSON.stringify(fresh));
+                    restoreRenderReviews(placeId);
+                    renderProfile();
+                } catch (error) {
+                    window.alert("Не удалось удалить отзыв из локального хранилища.");
+                }
+            });
+            header.appendChild(remove);
+        }
+
+        const body = document.createElement("p");
+        body.textContent = review.text || "";
+        card.append(header, body);
+        list.appendChild(card);
+    });
+}
+
+function restoreAddReview(event) {
+    event.preventDefault();
+    if (!restoreCurrentDetailPlaceId) return;
+    const input = document.getElementById("reviewTextInput");
+    const value = input.value.trim();
+    if (value.length < 5 || value.length > 500) {
+        input.setCustomValidity("Отзыв должен содержать от 5 до 500 символов.");
+        input.reportValidity();
+        input.setCustomValidity("");
+        return;
+    }
+    const store = restoreReadReviewStore();
+    if (!Array.isArray(store[restoreCurrentDetailPlaceId])) store[restoreCurrentDetailPlaceId] = [];
+    store[restoreCurrentDetailPlaceId].unshift({
+        author: restoreProfileName(),
+        authorKey: restoreProfileOwnerKey,
+        text: value,
+        date: new Date().toLocaleDateString("ru-RU")
+    });
+    try {
+        localStorage.setItem("bashkortostanReviews", JSON.stringify(store));
+        input.value = "";
+        restoreRenderReviews(restoreCurrentDetailPlaceId);
+        renderProfile();
+    } catch (error) {
+        window.alert("Не удалось сохранить отзыв на этом устройстве. Возможно, хранилище переполнено.");
+    }
+}
+
+function restoreAppendTag(parent, value) {
+    if (!value) return;
+    const tag = document.createElement("span");
+    tag.className = "detail-tag";
+    tag.textContent = String(value);
+    parent.appendChild(tag);
+}
+
+function openPlaceDetails(place) {
+    if (!place) return;
+    restoreDetailReturnPage = currentPage === "details" ? restoreDetailReturnPage : currentPage;
+    restoreCurrentDetailPlaceId = String(place.id);
+
+    const image = document.getElementById("detailImage");
+    const placeholder = document.getElementById("detailPhotoPlaceholder");
+    image.hidden = false;
+    placeholder.hidden = true;
+    image.src = place.photo || "";
+    image.alt = place.name || "Фотография места";
+    document.getElementById("detailCategory").textContent = place.categoryLabel || "Место";
+    document.getElementById("detailTitle").textContent = place.name || "Без названия";
+    document.getElementById("detailDescription").textContent = place.description || "Описание пока не добавлено.";
+
+    const distanceNode = document.getElementById("detailDistanceInfo");
+    if (hasUserLocation && Number.isFinite(Number(place.latitude)) && Number.isFinite(Number(place.longitude))) {
+        const distance = getDistance(userLat, userLon, Number(place.latitude), Number(place.longitude));
+        distanceNode.textContent = `≈ ${distance.toFixed(1)} км по прямой`;
+    } else {
+        distanceNode.textContent = "";
+    }
+    document.getElementById("detailRatingInfo").textContent = "Средний рейтинг пока не рассчитывается: общей базы оценок нет.";
+    document.getElementById("detailDistrict").textContent = place.district || "Не указано";
+    document.getElementById("detailCost").textContent = place.priceLevel || "Уточняется";
+    document.getElementById("detailAddress").textContent = place.address || "Адрес не указан";
+    const website = document.getElementById("detailWebsite");
+    website.replaceChildren();
+    if (place.website) {
+        const link = document.createElement("a");
+        link.href = place.website;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Открыть сайт";
+        website.appendChild(link);
+    } else {
+        website.textContent = "Не указан";
+    }
+    document.getElementById("detailVisitNote").textContent = place.visitNote || "Перед поездкой проверь актуальные условия посещения.";
+
+    const tags = document.getElementById("detailSummaryTags");
+    tags.replaceChildren();
+    restoreAppendTag(tags, place.categoryLabel);
+    (Array.isArray(place.tags) ? place.tags : []).forEach(tag => restoreAppendTag(tags, tag));
+
+    const credit = document.getElementById("detailPhotoCredit");
+    credit.replaceChildren();
+    if (place.photoCredit) {
+        credit.appendChild(document.createTextNode("Фото: "));
+        if (place.photoPage) {
+            const source = document.createElement("a");
+            source.href = place.photoPage;
+            source.target = "_blank";
+            source.rel = "noopener noreferrer";
+            source.textContent = place.photoCredit;
+            credit.appendChild(source);
+        } else {
+            credit.appendChild(document.createTextNode(place.photoCredit));
+        }
+        if (place.photoLicense) {
+            credit.appendChild(document.createTextNode(` · ${place.photoLicense}`));
+            if (place.licenseUrl) {
+                const license = document.createElement("a");
+                license.href = place.licenseUrl;
+                license.target = "_blank";
+                license.rel = "noopener noreferrer";
+                license.textContent = "Условия лицензии";
+                credit.appendChild(document.createTextNode(" ("));
+                credit.appendChild(license);
+                credit.appendChild(document.createTextNode(")"));
+            }
+        }
+    } else {
+        credit.textContent = "Источник фотографии не указан.";
+    }
+
+    document.getElementById("reviewTextInput").value = "";
+    restoreRenderReviews(restoreCurrentDetailPlaceId);
+    switchPage("details");
+}
+
+// Расширяем стандартное переключение страниц отдельной страницей подробностей.
+function switchPage(pageName) {
+    const pages = { home: homeView, catalog: catalogView, details: document.getElementById("placeDetailsView"), map: mapView, favorites: favoritesView, profile: profileView };
+    if (!pages[pageName]) pageName = "home";
+    currentPage = pageName;
+    Object.entries(pages).forEach(([name, element]) => {
+        const active = name === pageName;
+        element.hidden = !active;
+        element.classList.toggle("active", active);
+    });
+    const activeTab = pageName === "catalog" || pageName === "details"
+        ? (pageName === "details" && restoreDetailReturnPage === "favorites" ? "favorites" : "home")
+        : pageName;
+    document.querySelectorAll(".nav-item").forEach(button => {
+        button.classList.toggle("active", button.dataset.tab === activeTab);
+    });
+    if (pageName === "favorites") renderFavorites();
+    if (pageName === "catalog") renderCatalog();
+    if (pageName === "profile") renderProfile();
+    if (pageName === "map") { updateRouteCarouselButtons(); restoreRenderRouteDestinationCards(); }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// Возвращаем полезные фильтры, опираясь на поля реального каталога.
+const restoreCatalogDistrict = document.createElement("select");
+restoreCatalogDistrict.id = "restoreCatalogDistrict";
+restoreCatalogDistrict.setAttribute("aria-label", "Район");
+restoreCatalogDistrict.innerHTML = '<option value="all">Все районы</option>';
+const restoreCatalogTag = document.createElement("select");
+restoreCatalogTag.id = "restoreCatalogTag";
+restoreCatalogTag.setAttribute("aria-label", "Тег или интерес");
+restoreCatalogTag.innerHTML = '<option value="all">Все интересы</option>';
+const restoreCatalogPopularity = document.createElement("select");
+restoreCatalogPopularity.id = "restoreCatalogPopularity";
+restoreCatalogPopularity.setAttribute("aria-label", "Популярность");
+restoreCatalogPopularity.innerHTML = '<option value="all">Все места</option><option value="popular">Популярные</option><option value="other">Остальные места</option>';
+const restoreCatalogDistance = document.createElement("select");
+restoreCatalogDistance.id = "restoreCatalogDistance";
+restoreCatalogDistance.setAttribute("aria-label", "Расстояние");
+restoreCatalogDistance.innerHTML = '<option value="all">Любое расстояние</option><option value="under30">До 30 км</option><option value="30to100">30–100 км</option><option value="over100">Более 100 км</option>';
+const restoreFilterFields = document.querySelector("#catalogFilters");
+if (restoreFilterFields && !document.getElementById(restoreCatalogDistrict.id)) {
+    const makeField = (label, select) => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "filter-field";
+        const title = document.createElement("label");
+        title.textContent = label;
+        title.htmlFor = select.id;
+        wrapper.append(title, select);
+        grid.appendChild(wrapper);
+    };
+    const grid = restoreFilterFields.querySelector(".filters-grid") || restoreFilterFields;
+    makeField("Район", restoreCatalogDistrict);
+    makeField("Интерес", restoreCatalogTag);
+    makeField("Популярность", restoreCatalogPopularity);
+    makeField("Расстояние", restoreCatalogDistance);
+    const resetButton = document.getElementById("resetCatalogFilters");
+    if (resetButton) restoreFilterFields.appendChild(resetButton);
+}
+
+function restoreFillCatalogFilters() {
+    if (!allPlaces.length) return;
+    const districts = [...new Set(allPlaces.map(place => place.district).filter(Boolean))].sort((a,b) => a.localeCompare(b,"ru"));
+    const tags = [...new Set(allPlaces.flatMap(place => Array.isArray(place.tags) ? place.tags : []))].sort((a,b) => a.localeCompare(b,"ru"));
+    const fill = (select, values, firstLabel) => {
+        const old = select.value;
+        select.replaceChildren(new Option(firstLabel, "all"));
+        values.forEach(value => select.add(new Option(value, value)));
+        select.value = values.includes(old) ? old : "all";
+    };
+    fill(restoreCatalogDistrict, districts, "Все районы");
+    fill(restoreCatalogTag, tags, "Все интересы");
+}
+
+function renderCatalog() {
+    const query = catalogSearchInput.value.trim().toLocaleLowerCase("ru");
+    const category = catalogCategoryFilter.value;
+    const district = restoreCatalogDistrict.value;
+    const tag = restoreCatalogTag.value;
+    const popularity = restoreCatalogPopularity.value;
+    const distanceMode = restoreCatalogDistance.value;
+    let results = allPlaces.filter(place => {
+        if (category !== "all" && place.category !== category) return false;
+        if (district !== "all" && place.district !== district) return false;
+        if (tag !== "all" && !(Array.isArray(place.tags) && place.tags.includes(tag))) return false;
+        if (popularity === "popular" && place.isPopular !== true) return false;
+        if (popularity === "other" && place.isPopular === true) return false;
+        const searchable = [place.name, place.description, place.categoryLabel, place.district, ...(place.tags || [])].join(" ").toLocaleLowerCase("ru");
+        if (query && !searchable.includes(query)) return false;
+        if (distanceMode !== "all") {
+            if (!hasUserLocation) return false;
+            const distance = getDistance(userLat, userLon, Number(place.latitude), Number(place.longitude));
+            if (!Number.isFinite(distance)) return false;
+            if (distanceMode === "under30" && distance > 30) return false;
+            if (distanceMode === "30to100" && (distance < 30 || distance > 100)) return false;
+            if (distanceMode === "over100" && distance <= 100) return false;
+        }
+        return true;
+    });
+    if (catalogSort.value === "name") results.sort((a,b) => a.name.localeCompare(b.name,"ru"));
+    else if (catalogSort.value === "nearest" && hasUserLocation) results.sort((a,b) => getDistance(userLat,userLon,Number(a.latitude),Number(a.longitude)) - getDistance(userLat,userLon,Number(b.latitude),Number(b.longitude)));
+    else results.sort((a,b) => (a.popularRank ?? 999) - (b.popularRank ?? 999));
+    catalogGrid.replaceChildren();
+    catalogResultsCount.textContent = `Найдено мест: ${results.length} из ${allPlaces.length}`;
+    catalogEmpty.hidden = results.length !== 0;
+    catalogGrid.hidden = results.length === 0;
+    results.forEach(place => catalogGrid.appendChild(createPlaceCard(place)));
+}
+
+// Фильтры и действия профиля.
+document.getElementById("detailBackButton").addEventListener("click", () => switchPage(restoreDetailReturnPage || "home"));
+document.getElementById("detailImage").addEventListener("error", () => {
+    document.getElementById("detailImage").hidden = true;
+    document.getElementById("detailPhotoPlaceholder").hidden = false;
+});
+document.getElementById("routeFromDetailButton").addEventListener("click", () => {
+    const id = String(restoreCurrentDetailPlaceId || "");
+    const select = document.getElementById("routeDestinationSelect");
+    if (select && id) {
+        select.value = id;
+        select.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    switchPage("map");
+    restoreRenderRouteDestinationCards();
+});
+document.getElementById("reviewForm").addEventListener("submit", restoreAddReview);
+document.getElementById("profileAvatar").addEventListener("error", () => {
+    document.getElementById("profileAvatar").hidden = true;
+    document.getElementById("profileAvatarFallback").hidden = false;
+});
+document.getElementById("profileForm").addEventListener("submit", event => {
+    event.preventDefault();
+    const value = document.getElementById("profileDisplayNameInput").value.trim();
+    if (value.length > 32) return;
+    restoreProfileSettings.displayName = value;
+    try {
+        localStorage.setItem(restoreProfileStorageKey, JSON.stringify(restoreProfileSettings));
+        document.getElementById("profileSaveStatus").textContent = value ? "Имя сохранено на этом устройстве." : "Будет использоваться имя из Telegram.";
+        renderProfile();
+    } catch (error) {
+        document.getElementById("profileSaveStatus").textContent = "Не удалось сохранить имя локально.";
+    }
+});
+document.getElementById("profileResetButton").addEventListener("click", () => {
+    restoreProfileSettings.displayName = "";
+    try {
+        localStorage.setItem(restoreProfileStorageKey, JSON.stringify(restoreProfileSettings));
+        document.getElementById("profileSaveStatus").textContent = "Имя из Telegram восстановлено.";
+        renderProfile();
+    } catch (error) {
+        document.getElementById("profileSaveStatus").textContent = "Не удалось сбросить имя.";
+    }
+});
+
+// Поиск и выбор пункта назначения в горизонтальной карусели.
+const restoreRouteSearch = document.getElementById("routeDestinationSearch");
+const restoreRouteCards = document.getElementById("routeDestinationCards");
+const restoreRouteEmpty = document.getElementById("routeDestinationEmpty");
+const restoreRouteFavButton = document.getElementById("routeDestinationFavButton");
+const restoreRoutePrev = document.getElementById("routeDestinationPrevButton");
+const restoreRouteNext = document.getElementById("routeDestinationNextButton");
+
+function restoreRenderRouteDestinationCards() {
+    if (!restoreRouteCards || !routeDestinationSelect) return;
+    const query = restoreRouteSearch.value.trim().toLocaleLowerCase("ru");
+    const options = allPlaces.filter(place => {
+        if (restoreRouteFavoritesOnly && !favoriteIds.has(place.id)) return false;
+        if (!Number.isFinite(Number(place.latitude)) || !Number.isFinite(Number(place.longitude))) return false;
+        const text = [place.name, place.categoryLabel, ...(place.tags || [])].join(" ").toLocaleLowerCase("ru");
+        return !query || text.includes(query);
+    });
+    restoreRouteCards.replaceChildren();
+    options.forEach(place => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "route-destination-card";
+        button.classList.toggle("active", String(routeDestinationSelect.value) === String(place.id));
+        button.setAttribute("aria-pressed", String(String(routeDestinationSelect.value) === String(place.id)));
+        const image = document.createElement("img");
+        image.src = place.photo || "";
+        image.alt = "";
+        image.loading = "lazy";
+        image.addEventListener("error", () => image.classList.add("image-missing"));
+        const title = document.createElement("strong");
+        title.textContent = place.name;
+        const category = document.createElement("span");
+        category.textContent = place.categoryLabel || "Место";
+        button.append(image, title, category);
+        button.addEventListener("click", () => {
+            routeDestinationSelect.value = String(place.id);
+            routeDestinationSelect.dispatchEvent(new Event("change", { bubbles: true }));
+            restoreRenderRouteDestinationCards();
+        });
+        restoreRouteCards.appendChild(button);
+    });
+    restoreRouteEmpty.hidden = options.length > 0;
+    restoreUpdateDestinationArrows();
+}
+
+function restoreUpdateDestinationArrows() {
+    const max = Math.max(0, restoreRouteCards.scrollWidth - restoreRouteCards.clientWidth);
+    restoreRoutePrev.disabled = restoreRouteCards.scrollLeft <= 2;
+    restoreRouteNext.disabled = max <= 2 || restoreRouteCards.scrollLeft >= max - 2;
+}
+function restoreScrollDestinations(direction) {
+    const card = restoreRouteCards.querySelector(".route-destination-card");
+    if (!card) return;
+    const gap = Number.parseFloat(getComputedStyle(restoreRouteCards).gap) || 0;
+    restoreRouteCards.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: "smooth" });
+}
+restoreRouteSearch.addEventListener("input", restoreRenderRouteDestinationCards);
+restoreRouteFavButton.addEventListener("click", () => {
+    restoreRouteFavoritesOnly = !restoreRouteFavoritesOnly;
+    restoreRouteFavButton.setAttribute("aria-pressed", String(restoreRouteFavoritesOnly));
+    restoreRouteFavButton.textContent = restoreRouteFavoritesOnly ? "♥ Только избранное" : "♡ Избранное";
+    restoreRenderRouteDestinationCards();
+});
+restoreRoutePrev.addEventListener("click", () => restoreScrollDestinations(-1));
+restoreRouteNext.addEventListener("click", () => restoreScrollDestinations(1));
+restoreRouteCards.addEventListener("scroll", restoreUpdateDestinationArrows, { passive: true });
+restoreRouteCards.addEventListener("wheel", event => {
+    if (event.ctrlKey) return;
+    const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+    const max = Math.max(0, restoreRouteCards.scrollWidth - restoreRouteCards.clientWidth);
+    const next = Math.max(0, Math.min(max, restoreRouteCards.scrollLeft + delta));
+    if (next === restoreRouteCards.scrollLeft) return;
+    event.preventDefault();
+    restoreRouteCards.scrollLeft = next;
+}, { passive: false });
+routeDestinationSelect.addEventListener("change", restoreRenderRouteDestinationCards);
+window.addEventListener("resize", restoreUpdateDestinationArrows);
+
+// После загрузки данных обновляем локальные фильтры и карусель назначения.
+const restorePlacesObserver = new MutationObserver(() => {
+    if (allPlaces.length) {
+        restoreFillCatalogFilters();
+        restoreRenderRouteDestinationCards();
+        renderProfile();
+    }
+});
+restorePlacesObserver.observe(catalogGrid, { childList: true });
+if (allPlaces.length) {
+    restoreFillCatalogFilters();
+    restoreRenderRouteDestinationCards();
+    renderProfile();
+}
+
+
+// Реакция дополнительных фильтров каталога.
+[restoreCatalogDistrict, restoreCatalogTag, restoreCatalogPopularity, restoreCatalogDistance].forEach(select => {
+    select.addEventListener("change", renderCatalog);
+});
+
+// Обновляем маршрутный список сразу после изменения избранного.
+function toggleFavorite(placeId) {
+    if (favoriteIds.has(placeId)) favoriteIds.delete(placeId);
+    else favoriteIds.add(placeId);
+    saveFavorites();
+    renderPlaces();
+    renderFavorites();
+    renderProfile();
+    if (currentPage === "catalog") renderCatalog();
+    restoreRenderRouteDestinationCards();
+}
+
+
+document.getElementById("resetCatalogFilters").addEventListener("click", () => {
+    restoreCatalogDistrict.value = "all";
+    restoreCatalogTag.value = "all";
+    restoreCatalogPopularity.value = "all";
+    restoreCatalogDistance.value = "all";
+    renderCatalog();
+});
