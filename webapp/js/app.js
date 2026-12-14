@@ -192,7 +192,7 @@ popularPlaces.addEventListener("wheel", (event) => {
     // Для обычной мыши берём deltaY, для горизонтального тачпада — deltaX.
     let delta = Math.abs(event.deltaX) > Math.abs(event.deltaY)
         ? event.deltaX
-        : event.deltaY;
+        : -event.deltaY;
 
     // Переводим значения прокрутки в пиксели, если нужно.
     if (event.deltaMode === 1) {
@@ -1473,7 +1473,7 @@ routeProviders.addEventListener("wheel", event => {
 
     let delta = Math.abs(event.deltaX) > Math.abs(event.deltaY)
         ? event.deltaX
-        : event.deltaY;
+        : -event.deltaY;
 
     if (event.deltaMode === 1) {
         delta *= 16;
@@ -1888,91 +1888,392 @@ function switchPage(pageName) {
     window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-// Возвращаем полезные фильтры, опираясь на поля реального каталога.
+
+// ========================================
+// УМНЫЕ ФИЛЬТРЫ КАТАЛОГА
+// ========================================
+
 const restoreCatalogDistrict = document.createElement("select");
 restoreCatalogDistrict.id = "restoreCatalogDistrict";
-restoreCatalogDistrict.setAttribute("aria-label", "Район");
 restoreCatalogDistrict.innerHTML = '<option value="all">Все районы</option>';
+
 const restoreCatalogTag = document.createElement("select");
 restoreCatalogTag.id = "restoreCatalogTag";
-restoreCatalogTag.setAttribute("aria-label", "Тег или интерес");
-restoreCatalogTag.innerHTML = '<option value="all">Все интересы</option>';
+
 const restoreCatalogPopularity = document.createElement("select");
 restoreCatalogPopularity.id = "restoreCatalogPopularity";
-restoreCatalogPopularity.setAttribute("aria-label", "Популярность");
-restoreCatalogPopularity.innerHTML = '<option value="all">Все места</option><option value="popular">Популярные</option><option value="other">Остальные места</option>';
+restoreCatalogPopularity.innerHTML =
+    '<option value="all">Все места</option><option value="popular">Популярные</option><option value="other">Остальные места</option>';
+
 const restoreCatalogDistance = document.createElement("select");
 restoreCatalogDistance.id = "restoreCatalogDistance";
-restoreCatalogDistance.setAttribute("aria-label", "Расстояние");
-restoreCatalogDistance.innerHTML = '<option value="all">Любое расстояние</option><option value="under30">До 30 км</option><option value="30to100">30–100 км</option><option value="over100">Более 100 км</option>';
+restoreCatalogDistance.innerHTML =
+    '<option value="all">Любое расстояние</option><option value="under30">До 30 км</option><option value="30to100">30–100 км</option><option value="over100">Более 100 км</option>';
+
 const restoreFilterFields = document.querySelector("#catalogFilters");
+
+let restoreDistrictWrapper = null;
+let restorePopularityWrapper = null;
+
 if (restoreFilterFields && !document.getElementById(restoreCatalogDistrict.id)) {
+
     const makeField = (label, select) => {
         const wrapper = document.createElement("div");
         wrapper.className = "filter-field";
+
         const title = document.createElement("label");
         title.textContent = label;
         title.htmlFor = select.id;
+
         wrapper.append(title, select);
-        grid.appendChild(wrapper);
+        restoreFilterFields.appendChild(wrapper);
+
+        return wrapper;
     };
-    const grid = restoreFilterFields.querySelector(".filters-grid") || restoreFilterFields;
-    makeField("Район", restoreCatalogDistrict);
+
+    restoreDistrictWrapper = makeField("Район", restoreCatalogDistrict);
     makeField("Интерес", restoreCatalogTag);
-    makeField("Популярность", restoreCatalogPopularity);
+    restorePopularityWrapper = makeField("Популярность", restoreCatalogPopularity);
     makeField("Расстояние", restoreCatalogDistance);
-    const resetButton = document.getElementById("resetCatalogFilters");
-    if (resetButton) restoreFilterFields.appendChild(resetButton);
 }
 
-function restoreFillCatalogFilters() {
-    if (!allPlaces.length) return;
-    const districts = [...new Set(allPlaces.map(place => place.district).filter(Boolean))].sort((a,b) => a.localeCompare(b,"ru"));
-    const tags = [...new Set(allPlaces.flatMap(place => Array.isArray(place.tags) ? place.tags : []))].sort((a,b) => a.localeCompare(b,"ru"));
-    const fill = (select, values, firstLabel) => {
-        const old = select.value;
-        select.replaceChildren(new Option(firstLabel, "all"));
-        values.forEach(value => select.add(new Option(value, value)));
-        select.value = values.includes(old) ? old : "all";
-    };
-    fill(restoreCatalogDistrict, districts, "Все районы");
-    fill(restoreCatalogTag, tags, "Все интересы");
+// Районы пока заполнены не у всех мест.
+// Популярность оставляем в сортировке, без отдельного фильтра.
+if (restoreDistrictWrapper) restoreDistrictWrapper.hidden = true;
+if (restorePopularityWrapper) restorePopularityWrapper.hidden = true;
+
+restoreCatalogDistrict.value = "all";
+restoreCatalogPopularity.value = "all";
+
+// Семь объединённых направлений вместо 48 отдельных тегов.
+const restoreInterestGroups = [
+    {
+        value: "nature",
+        label: "Природа и горы",
+        tags: [
+            "природа", "горы", "скалы", "лес", "поход",
+            "панорама", "виды", "экотуризм", "экотропа",
+            "экология", "памятник природы", "заповедник",
+            "природный парк"
+        ],
+        categories: ["reserves"]
+    },
+    {
+        value: "water",
+        label: "Озёра и водопады",
+        tags: [
+            "озеро", "вода", "водопад", "водохранилище",
+            "источник", "река", "пляж"
+        ],
+        categories: ["lakes", "waterfalls"]
+    },
+    {
+        value: "history",
+        label: "История и архитектура",
+        tags: [
+            "история", "архитектура", "наследие",
+            "памятник", "монумент", "мемориал",
+            "военная история"
+        ],
+        categories: ["monuments"]
+    },
+    {
+        value: "culture",
+        label: "Культура и музеи",
+        tags: [
+            "культура", "музей", "литература",
+            "музыка", "наскальная живопись"
+        ],
+        categories: ["museums"]
+    },
+    {
+        value: "walks",
+        label: "Парки и прогулки",
+        tags: ["парк", "прогулка", "фонтан", "символ Уфы"],
+        categories: ["parks"]
+    },
+    {
+        value: "food",
+        label: "Еда и кафе",
+        tags: ["еда", "кафе"],
+        categories: ["restaurants"]
+    },
+    {
+        value: "geology",
+        label: "Пещеры и геология",
+        tags: [
+            "пещера", "спелеология", "геология",
+            "карст", "гипс", "лёд", "шихан"
+        ],
+        categories: ["caves"]
+    }
+];
+
+const restoreInterestMap = new Map(
+    restoreInterestGroups.map(group => [group.value, group])
+);
+
+// Подсказка пользователю.
+const restoreSmartFilterMessage = document.createElement("p");
+restoreSmartFilterMessage.className = "filter-hint";
+restoreSmartFilterMessage.setAttribute("role", "status");
+restoreSmartFilterMessage.hidden = true;
+
+if (restoreFilterFields && resetCatalogFilters) {
+    restoreFilterFields.insertBefore(
+        restoreSmartFilterMessage,
+        resetCatalogFilters
+    );
 }
 
-function renderCatalog() {
-    const query = catalogSearchInput.value.trim().toLocaleLowerCase("ru");
+// Проверяем, относится ли место к выбранному интересу.
+function restoreMatchesInterest(place, interest) {
+
+    if (interest === "all") return true;
+
+    const group = restoreInterestMap.get(interest);
+
+    if (!group) return true;
+
+    const tags = Array.isArray(place.tags) ? place.tags : [];
+
+    return group.tags.some(tag => tags.includes(tag))
+        || group.categories.includes(place.category);
+}
+
+// Получаем места с учётом всех активных фильтров.
+// excludedFacet позволяет проверить варианты одного фильтра,
+// не учитывая его текущее значение.
+function restoreGetCatalogMatches(excludedFacet = "") {
+
     const category = catalogCategoryFilter.value;
-    const district = restoreCatalogDistrict.value;
-    const tag = restoreCatalogTag.value;
-    const popularity = restoreCatalogPopularity.value;
+    const interest = restoreCatalogTag.value;
     const distanceMode = restoreCatalogDistance.value;
-    let results = allPlaces.filter(place => {
-        if (category !== "all" && place.category !== category) return false;
-        if (district !== "all" && place.district !== district) return false;
-        if (tag !== "all" && !(Array.isArray(place.tags) && place.tags.includes(tag))) return false;
-        if (popularity === "popular" && place.isPopular !== true) return false;
-        if (popularity === "other" && place.isPopular === true) return false;
-        const searchable = [place.name, place.description, place.categoryLabel, place.district, ...(place.tags || [])].join(" ").toLocaleLowerCase("ru");
-        if (query && !searchable.includes(query)) return false;
-        if (distanceMode !== "all") {
-            if (!hasUserLocation) return false;
-            const distance = getDistance(userLat, userLon, Number(place.latitude), Number(place.longitude));
-            if (!Number.isFinite(distance)) return false;
-            if (distanceMode === "under30" && distance > 30) return false;
-            if (distanceMode === "30to100" && (distance < 30 || distance > 100)) return false;
-            if (distanceMode === "over100" && distance <= 100) return false;
+
+    const query = catalogSearchInput.value
+        .trim()
+        .toLocaleLowerCase("ru");
+
+    return allPlaces.filter(place => {
+
+        if (
+            excludedFacet !== "category" &&
+            category !== "all" &&
+            place.category !== category
+        ) {
+            return false;
         }
+
+        if (
+            excludedFacet !== "interest" &&
+            interest !== "all" &&
+            !restoreMatchesInterest(place, interest)
+        ) {
+            return false;
+        }
+
+        if (excludedFacet !== "distance" && distanceMode !== "all") {
+
+            if (!hasUserLocation) return false;
+
+            const distance = getDistance(
+                userLat,
+                userLon,
+                Number(place.latitude),
+                Number(place.longitude)
+            );
+
+            if (!Number.isFinite(distance)) return false;
+
+            if (distanceMode === "under30" && distance > 30) return false;
+
+            if (
+                distanceMode === "30to100" &&
+                (distance <= 30 || distance > 100)
+            ) {
+                return false;
+            }
+
+            if (distanceMode === "over100" && distance <= 100) {
+                return false;
+            }
+        }
+
+        if (query) {
+
+            const searchable = [
+                place.name,
+                place.description,
+                place.categoryLabel,
+                place.district,
+                ...(place.tags || [])
+            ].join(" ").toLocaleLowerCase("ru");
+
+            if (!searchable.includes(query)) return false;
+        }
+
         return true;
     });
-    if (catalogSort.value === "name") results.sort((a,b) => a.name.localeCompare(b.name,"ru"));
-    else if (catalogSort.value === "nearest" && hasUserLocation) results.sort((a,b) => getDistance(userLat,userLon,Number(a.latitude),Number(a.longitude)) - getDistance(userLat,userLon,Number(b.latitude),Number(b.longitude)));
-    else results.sort((a,b) => (a.popularRank ?? 999) - (b.popularRank ?? 999));
+}
+
+// Считаем количество мест для отдельного варианта фильтра.
+function restoreGetCatalogFacetCount(facet, value) {
+
+    const candidates = restoreGetCatalogMatches(facet);
+
+    if (value === "all") return candidates.length;
+
+    if (facet === "category") {
+        return candidates.filter(place => place.category === value).length;
+    }
+
+    if (facet === "interest") {
+        return candidates.filter(
+            place => restoreMatchesInterest(place, value)
+        ).length;
+    }
+
+    if (facet === "distance") {
+
+        if (!hasUserLocation) return 0;
+
+        return candidates.filter(place => {
+
+            const distance = getDistance(
+                userLat,
+                userLon,
+                Number(place.latitude),
+                Number(place.longitude)
+            );
+
+            if (!Number.isFinite(distance)) return false;
+
+            if (value === "under30") return distance <= 30;
+
+            if (value === "30to100") {
+                return distance > 30 && distance <= 100;
+            }
+
+            if (value === "over100") return distance > 100;
+
+            return true;
+        }).length;
+    }
+
+    return candidates.length;
+}
+
+// Показываем количество мест и отключаем пустые варианты.
+function restoreUpdateCatalogFilterCounts() {
+
+    const fields = [
+        { select: catalogCategoryFilter, facet: "category" },
+        { select: restoreCatalogTag, facet: "interest" },
+        { select: restoreCatalogDistance, facet: "distance" }
+    ];
+
+    fields.forEach(({ select, facet }) => {
+
+        Array.from(select.options).forEach(option => {
+
+            if (!option.dataset.baseLabel) {
+                option.dataset.baseLabel =
+                    option.textContent.replace(/\s+\(\d+\)$/, "");
+            }
+
+            const count = restoreGetCatalogFacetCount(
+                facet,
+                option.value
+            );
+
+            option.textContent =
+                `${option.dataset.baseLabel} (${count})`;
+
+            option.disabled =
+                option.value !== "all" &&
+                count === 0 &&
+                option.value !== select.value;
+        });
+    });
+}
+
+// Заполняем список интересов.
+function restoreFillCatalogFilters() {
+
+    if (!allPlaces.length) return;
+
+    const previousInterest = restoreCatalogTag.value;
+
+    restoreCatalogTag.replaceChildren(
+        new Option("Все направления", "all")
+    );
+
+    restoreInterestGroups.forEach(group => {
+
+        restoreCatalogTag.add(
+            new Option(group.label, group.value)
+        );
+
+    });
+
+    restoreCatalogTag.value =
+        restoreInterestMap.has(previousInterest)
+            ? previousInterest
+            : "all";
+
+    restoreUpdateCatalogFilterCounts();
+}
+
+// Обновлённое отображение каталога.
+function renderCatalog() {
+
+    if (!allPlaces.length) return;
+
+    restoreUpdateCatalogFilterCounts();
+
+    let results = restoreGetCatalogMatches();
+
+    // Сортировка не исключает места, а только меняет их порядок.
+    if (catalogSort.value === "name") {
+
+        results.sort((a, b) =>
+            a.name.localeCompare(b.name, "ru")
+        );
+
+    } else if (catalogSort.value === "nearest" && hasUserLocation) {
+
+        results.sort((a, b) =>
+            getDistance(
+                userLat, userLon,
+                Number(a.latitude), Number(a.longitude)
+            ) -
+            getDistance(
+                userLat, userLon,
+                Number(b.latitude), Number(b.longitude)
+            )
+        );
+
+    } else {
+
+        results.sort((a, b) =>
+            (a.popularRank ?? 999) -
+            (b.popularRank ?? 999)
+        );
+    }
+
     catalogGrid.replaceChildren();
-    catalogResultsCount.textContent = `Найдено мест: ${results.length} из ${allPlaces.length}`;
+
+    catalogResultsCount.textContent =
+        `Найдено мест: ${results.length} из ${allPlaces.length}`;
+
     catalogEmpty.hidden = results.length !== 0;
     catalogGrid.hidden = results.length === 0;
-    results.forEach(place => catalogGrid.appendChild(createPlaceCard(place)));
+
+    results.forEach(place => {
+        catalogGrid.appendChild(createPlaceCard(place));
+    });
 }
+
 
 // Фильтры и действия профиля.
 document.getElementById("detailBackButton").addEventListener("click", () => switchPage(restoreDetailReturnPage || "home"));
@@ -2087,7 +2388,9 @@ restoreRouteNext.addEventListener("click", () => restoreScrollDestinations(1));
 restoreRouteCards.addEventListener("scroll", restoreUpdateDestinationArrows, { passive: true });
 restoreRouteCards.addEventListener("wheel", event => {
     if (event.ctrlKey) return;
-    const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+    const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY)
+        ? event.deltaX
+        : -event.deltaY;
     const max = Math.max(0, restoreRouteCards.scrollWidth - restoreRouteCards.clientWidth);
     const next = Math.max(0, Math.min(max, restoreRouteCards.scrollLeft + delta));
     if (next === restoreRouteCards.scrollLeft) return;
@@ -2114,8 +2417,36 @@ if (allPlaces.length) {
 
 
 // Реакция дополнительных фильтров каталога.
-[restoreCatalogDistrict, restoreCatalogTag, restoreCatalogPopularity, restoreCatalogDistance].forEach(select => {
-    select.addEventListener("change", renderCatalog);
+// Реакция умных фильтров.
+[
+    { select: catalogCategoryFilter, facet: "category" },
+    { select: restoreCatalogTag, facet: "interest" },
+    { select: restoreCatalogDistance, facet: "distance" }
+].forEach(({ select, facet }) => {
+
+    select.addEventListener("change", () => {
+
+        const value = select.value;
+
+        // Не позволяем выбрать сочетание без результатов.
+        if (
+            value !== "all" &&
+            restoreGetCatalogFacetCount(facet, value) === 0
+        ) {
+            select.value = "all";
+
+            restoreSmartFilterMessage.textContent =
+                "Этот вариант несовместим с выбранными фильтрами. Выбор не применён.";
+
+            restoreSmartFilterMessage.hidden = false;
+
+        } else {
+
+            restoreSmartFilterMessage.hidden = true;
+        }
+
+        renderCatalog();
+    });
 });
 
 // Обновляем маршрутный список сразу после изменения избранного.
