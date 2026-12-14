@@ -13,7 +13,7 @@ def get_location_keyboard() -> ReplyKeyboardMarkup:
         keyboard=[
             [
                 KeyboardButton(
-                    text="Отправить текущую геопозицию (один раз)",
+                    text="Отправить текущую геопозицию",
                     request_location=True
                 )
             ],
